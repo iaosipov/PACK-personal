@@ -92,9 +92,9 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.121](#d121-activity-parity) | Activity Parity (Labor = Leisure) | current | D.020, PRINC.038 |
 | [D.122](#d122-flight-hours-vs-checkmark) | Flight Hours vs. Completion Checkmark | current | METHOD.001, D.016 |
 | [D.123](#d123-fundamental-vs-applied-role) | Fundamental Role vs. Applied Role | current | ROLE.001, D.002 |
-| [D.124](#d124-rhythm-speed-value) | Rhythm vs. Speed vs. Value (Development Layers) | current | ROLE.TRAJ.001, PRINC.041 |
+| [D.124](#d124-rhythm-speed-value) | Rhythm vs. Speed vs. Value (Development Layers) | current | FORM.087, PRINC.041 |
 | [D.125](#d125-wanting-liking-joy) | Wanting vs. Liking vs. Joy (Three Pleasure Types) | current | D.096, D.088 |
-| [D.126](#d126-problem-level-worldview-mastery-systems) | Problem Level: Worldview / Mastery / Systems | current | FORM.041 |
+| [D.126](#d126-problem-level-attention-worldview-mastery-systems) | Problem Level: Attention / Worldview / Mastery / Systems | current | FORM.041 |
 | [D.127](#d127-creative-debt-vs-technical-debt) | Creative Debt vs. Technical Debt | current | D.099, METHOD.010 |
 | [D.128](#d128-click-resonance-vibration) | Click / Resonance / Vibration (Development Signals) | current | D.087, METHOD.003 |
 | [D.129](#d129-biological-vs-cyberhuman) | Biological Human vs. Cyberhuman | current | D.050, ARCH.001, CHR.006 |
@@ -106,7 +106,7 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.135](#d135-approval-vs-reality-orientation) | Approval Orientation vs. Reality Orientation | current | PRINC.045, D.021 |
 | [D.136](#d136-loaded-context-vs-abstract-intelligence) | Loaded Context vs. Abstract Intelligence | current | — |
 | [D.137](#d137-profile-vs-level) | Profile vs. Level (Профиль ≠ Уровень) | current | MIM.FORM.006 |
-| [D.138](#d138-thinking-skills-vs-applied-skills) | Thinking Skills vs. Applied Skills (Мыслительные vs Прикладные навыки) | current | FORM.006, ROLE.TRAJ.001, D.118 |
+| [D.138](#d138-thinking-skills-vs-applied-skills) | Thinking Skills vs. Applied Skills (Мыслительные vs Прикладные навыки) | current | FORM.006, FORM.087, D.118 |
 | [D.139](#d139-system-vs-characteristic) | System vs. Characteristic (Система ≠ Характеристика) | current | D.084, FORM.088 |
 | [D.140](#d140-characteristic-vs-measure-vs-value-vs-potential) | Characteristic vs. Measure vs. Value vs. Potential (Характеристика ≠ Показатель-шкала ≠ Значение ≠ Потенциал) | current | D.139, D.141, FORM.088, FORM.038 |
 | [D.141](#d141-system-vs-role) | System vs. Role (Система ≠ Роль) | current | D.139, FORM.087 |
@@ -116,15 +116,15 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.145](#d145-universal-guide-vs-personal-guide) | Universal Guide vs. Personal Guide (Универсальное руководство ≠ Персональное руководство) | current | WP-300 |
 | [D.146](#d146-domain-activity-vs-marker-event) | Domain Activity vs. Marker Event (Признак практики = активность в домене ≠ маркерное событие) | current | FORM.089, WP-214 |
 | [D.147](#d147-four-natures-of-personal-ai) | Four Natures of Personal AI (Инструмент ≠ Партнёр ≠ Память ≠ Зеркало) | current | DP.D.046, WP-167 |
-| [D.148](#d148-worldview-maturity-vs-worldview) | Worldview Maturity ≠ Worldview (Зрелость мировоззрения ≠ Мировоззрение — слот W измеряет степень, не наличие) | current | FORM.089, FORM.097 |
-| [D.149](#d149-exocortex-vs-iwe-orz) | Exocortex ≠ IWE/ОРЗ (именование слота M2 — родовое понятие vs конкретные инструменты) | current | FORM.089, DP.D.046 |
+| [D.148](#d148-worldview-maturity-vs-worldview) | Worldview Maturity ≠ Worldview (срез cp.wld измеряет зрелость, не наличие мировоззрения) | current | FORM.089, FORM.097 |
+| [D.149](#d149-exocortex-vs-iwe-orz) | Exocortex ≠ IWE Operation (cp.exo и cp.iwe — разные информационные срезы) | current | FORM.089, DP.D.046 |
 | [D.150](#d150-lr-focus-vs-out-of-scope) | LR Focus vs. Out-of-Scope (Фокус программы ЛР на четырёх узлах — остальное явно вне фокуса) | current | FORM.080, D.118, D.154 |
-| [D.151](#d151-slice-vs-slot) | Slice ≠ Slot (Срез = диагностический инструмент на момент ≠ слот = постоянная характеристика в структуре) | current | FORM.089, D.152 |
-| [D.152](#d152-node-axis-slice-characteristic) | Node / Axis / Slice / Characteristic (Четыре разных вопроса о модели развития Созидателя) | current | FORM.089, D.140 |
-| [D.153](#d153-agency-as-gate-vs-developmental-node) | Agency as Gate ≠ Developmental Node (Agency = поведенческий gate перехода ≠ самостоятельный узел развития) | current | FORM.089, CHR.001 |
+| [D.151](#d151-slice-vs-slot) | Slice ≠ Legacy/Curricular Slot (cp-срез текущего RCS ≠ W/M1–M4 как учебный ярлык) | current | FORM.089, D.152 |
+| [D.152](#d152-node-axis-slice-characteristic) | Node / Axis / bh-Characteristic / cp-Slice / Graduate Characteristic | current | FORM.089, D.140 |
+| [D.153](#d153-agency-as-gate-vs-developmental-node) | Agency as Gate ≠ Developmental Node (Agency = условие специального gate 4→5 ≠ самостоятельный узел развития) | current | FORM.089, FORM.093, CHR.001 |
 | [D.154](#d154-iwe-operation-vs-iwe-creation) | IWE Operation ≠ IWE Creation (Мастерство управления IWE ≠ мастерство создания IWE — два разных узла) | current | FORM.089, D.142 |
 | [D.155](#d155-four-states-creator) | Four States of Creator: Chaos / Dead-End / Pivot / Development (Четыре состояния созидателя + мета-принцип «диагностика предшествует действию») | current | D.134, FORM.078 |
-| [D.156](#d156-stage-as-behavior-mode) | Stage = Behavior Mode (4 indicators) ≠ Self-Assessment (Ступень = режим поведения по 4 индикаторам, не самооценка) | current | FORM.089, MIM.R.009 |
+| [D.156](#d156-stage-as-behavior-mode) | Stage = Verified Profile ≠ Self-Assessment (ступень = композиция bh + cp, а для ст.5 ещё FORM.093) | current | FORM.089, MIM.R.009 |
 | [D.157](#d157-systemic-self-development-project-vs-course) | Systemic Self-Development Project ≠ Course with Deadline (Бесконечный цикл vs разовая задача) | current | METHOD.008, MIM.R.007 |
 | [D.158](#d158-conceptualization-vs-memorization) | Thinking as Modeling ≠ Memorization (Мышление как моделирование ≠ запоминание определений) | current | FORM.102, FAIL.070, METHOD.035 |
 | [D.159](#d159-material-object-vs-description) | Material Object ≠ Description (4D-ontology) (Материальный объект ≠ Описание — фундамент 4D-онтологии) | current | D.005, D.160, METHOD.035 |
@@ -133,9 +133,9 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.162](#d162-qualification-vs-role) | Квалификация ≠ Роль созидателя (Порядковая ступень мастерства ≠ функциональная позиция) | current | FORM.087, FORM.105 (new) |
 | [D.163](#d163-culture-as-access-vs-mastery-as-result) | Культура (допуск) ≠ Мастерство (результат) — базовые практики vs владение методами | current | FORM.001 §3, FAIL.071 (new) |
 | [D.164](#d164-stage-of-learner-vs-qualification-level) | Ступень зрелости Ученика ≠ Степень квалификации — две оси: внутренняя зрелость роли vs внешнее признание мастерства | current | FORM.003, FORM.105, FORM.106 |
-| [D.165](#d165-informational-vs-mandatory-indicator) | Informational ≠ Mandatory Indicator (Рекомендательный индикатор не блокирует gate; стержневой входит в `min()`) | current | FORM.089 §5.2-§5.4 |
+| [D.165](#d165-informational-vs-mandatory-indicator) | Informational ≠ Mandatory Indicator (рекомендательный не блокирует gate; core-срезы образуют `core_cp_floor`, а cp.agt проверяется отдельно для 4→5) | current | FORM.089 §5.2-§5.4 |
 | [D.166](#d166-narrative-vs-operational-stage) | Narrative-stage ≠ Operational-mastery-stage (имя operational-оси выводится из narrative-носителя) | current | FORM.089 §6.3, D.154 |
-| [D.167](#d167-two-gate-vs-three-gate-graduation) | Two-Gate vs Three-Gate Graduation Model (Двойной gate Д→П vs Тройной gate П→М: метрики+мировоззрение vs метрики+шедевр+резидентура) | current | FORM.080 §7.1, FORM.109, MIM.WP.002 |
+| [D.167](#d167-two-gate-vs-three-gate-graduation) | Special Triple Gate LR 4→5 ≠ Double Gate RR Master (RCS+профиль+изменение ≠ метрики+защита) | current | FORM.089 §5.2, FORM.093 §7, FORM.109 §4 |
 | [D.168](#d168-prompt-vs-thought) | Промпт ≠ Мысль (Промпт — внешняя форма мысли как артефакт; Мысль — умение задавать вопрос, декомпозировать, удерживать контекст) | current | PD.CHR.011, PD.CHR.012, DP.D.046 |
 | [D.169](#d169-easy-life-trap-vs-genuine-fatigue) | Ловушка «жизни полегче» ≠ Реальное переутомление | current | D.148, DP.D.046 |
 | [D.170](#d170-forecast-vs-plan-vs-goal) | Прогноз ≠ план ≠ цель | current | D.171 |
@@ -149,6 +149,9 @@ Core conceptual distinctions for the Personal Development domain.
 | [D.178](#d178-specific-self-praise) | Конкретная самопохвала ≠ Обобщённая самопохвала | current | PD.METHOD.008, W-рефлексии |
 | [D.179](#d179-progress-as-trajectory) | Прогресс как траектория ≠ Накопление качеств | current | D.178, PD.FORM.089 |
 | [D.180](#d180-style-as-method-set) | Стиль = набор методов для комфорта/интереса/удобства (определение, не пара) | current | D.143, D.144, FORM.098, PD.METHOD.001-008 |
+| [D.181](#d181-experience-vs-professional) | Опыт ≠ Владение методом + SOTA | current | D.007, D.173 |
+| [D.182](#d182-personal-vs-work-vs-research-development) | Личное ≠ Рабочее ≠ Исследовательское развитие | current | D.181, PD.FORM.087 |
+| [D.199](#d199-work-name-method-result-vs-method-process) | Имя работы «Метод + Результат» ≠ «Метод + Процесс» | current | D.195 |
 
 ---
 
@@ -199,6 +202,8 @@ Core conceptual distinctions for the Personal Development domain.
 **Typical Confusion**: "John is our analyst" (person = role), "I am a developer" (identity = role)
 
 **Why It Matters**: Role clarity enables responsibility assignment. Person-role conflation leads to unclear accountability.
+
+**Пример само-применения роли**: когда человек моет себя, один носитель держит две роли одновременно — создатель (банщик) и целевая система (чистое тело). Тот же класс, что «мама купает ребёнка», но создатель и продукт совпадают в одном носителе (метапозиция). Так же устроена роль Ученика в саморазвитии: носитель одновременно тот, кто учит, и тот, кого учат. Роль здесь — функциональное место, не сам носитель.
 
 **Related Items**:
 - Roles: [02A-roles.md](02-domain-entities/02A-roles.md)
@@ -303,6 +308,7 @@ Core conceptual distinctions for the Personal Development domain.
 | Class | | Member |
 | Definition | | Example |
 | "Work" (category) | | "Meeting with X on Tuesday" (instance) |
+| "Ноутбук" (класс вещей) | | "Мой ноутбук на столе" (экземпляр в пространстве-времени) |
 | Reusable | | Unique occurrence |
 
 **Typical Confusion**: Using instance names as categories ("Zoom calls" as category vs. activity type)
@@ -1816,6 +1822,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 **Distinction Test**:
 - Am I attending to what grabbed my attention? (Yes → S1 automatic)
 - Am I attending to what I deliberately chose to focus on using a concept? (Yes → S2 conceptual)
+- The "must-not-forget" tell: does the action require *remembering* it or *making oneself* do it? (Yes → S2 — it is new, not yet automated.) On S1 there is nothing to remember; the action runs by itself. The felt effort of recall is itself a signature of S2.
 
 | Automatic Attention (S1) | vs. | Conceptual Attention (S2) |
 |-------------------------|-----|--------------------------|
@@ -1823,6 +1830,9 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 | Directed by salience/emotion | | Directed by chosen concepts |
 | Unlimited endurance | | Limited by cognitive resources |
 | Produces habitual behavior | | Produces conscious choices |
+| Nothing to remember — runs by itself | | Must be remembered / not forgotten |
+
+**Everyday markers**: one cannot recall *how* the rear-view mirror was checked while driving — it is on S1. But a self-development slot, or drinking water after waking, must still be consciously remembered — these remain on S2. The disappearance of the "must-not-forget" effort marks the S2 → S1 migration (compilation, PD.FORM.042; HD «Автоматизм ≠ Внимание»).
 
 **Typical Confusion**: "I'm paying attention" when actually on autopilot — the feeling of focus without conceptual direction
 
@@ -1954,7 +1964,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 
 **Typical Confusion**: Optimizing life for direct pleasure and wondering why it feels empty (hedonic treadmill vs. eudaimonic path)
 
-**Why It Matters**: Creator trajectory (ROLE.TRAJ.001) progressively shifts from direct pleasure toward system creation pleasure. This shift is an indicator of development stage.
+**Why It Matters**: Creator trajectory (FORM.087) progressively shifts from direct pleasure toward system creation pleasure. This shift is an indicator of development stage.
 
 **SoTA**: `current`
 - Revision criterion: Would change if direct and system-creation pleasures prove neurologically identical
@@ -2499,7 +2509,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 
 **Related Items**:
 - Failure Mode: [PD.FAIL.037](../05-failure-modes/PD.FAIL.037-treating-engineering-as-psychological.md)
-- Formalization: [PD.FORM.041](../02-domain-entities/formalizations/PD.FORM.041-three-levels-of-problem-origin.md)
+- Formalization: [PD.FORM.041](../02-domain-entities/formalizations/PD.FORM.041-four-levels-of-problem-origin.md)
 
 **SoTA**: `current`
 - Revision criterion: Would change if psychological framing proves equally actionable for self-development
@@ -2692,8 +2702,16 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 
 **Why It Matters**: Lifestyle is not "a set of habits" but "an engineering totality of methods realized across spheres." This reframing enables engineering-grade management of life.
 
+**Dynamics (добавлено 2026-07-10, WP-330 волна-2, карта возражений марафона):** стихийно сложившийся стиль (habits-режим) — не статичный набор, а совокупность методов, которая сама себя воспроизводит и сопротивляется изменению:
+1. ~43% ежедневных действий — автоматизмы, привязанные к месту и времени (Wood 2002); эти методы работают без участия хозяина.
+2. Эти методы сами порождают «пожары», съедающие время на их изменение: «командировка съела занятие» — не форс-мажор, а штатная работа методов распределения времени (петля тушения пожаров: Repenning-Sterman).
+3. Тушение отдельного пожара (одинарная петля: перенёс занятие) не меняет методы, которые пожары порождают; изменение требует двойной петли — вопрос не «как вернуть занятие», а «на чём держалась практика» (Argyris).
+
+**Тест на различение (динамика)**: пропуск практики объясняется обстоятельствами («не было времени, была командировка») → методы невидимы хозяину; объясняется конструкцией («практика требовала условий, которых мой стиль не даёт») → методы видимы.
+
 **Related Items**:
 - Distinction: [D.090](#d090-selfflow-vs-reflash)
+- Distinction: [D.189](#d189-lifestyle-change-as-skill) — навык изменения того, что описано здесь
 - Formalization: [PD.FORM.002](../02-domain-entities/formalizations/PD.FORM.002-development-directions.md)
 
 **SoTA**: `current`
@@ -3452,7 +3470,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 **Why It Matters**: Each layer builds on the previous. Attempting higher layers without solid lower ones collapses the development stack.
 
 **Related Items**:
-- Role trajectory: [PD.ROLE.TRAJ.001](../02-domain-entities/roles/PD.ROLE.TRAJ.001-creator-trajectory.md)
+- Role trajectory: [PD.FORM.087](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md)
 - Principle: [PD.PRINC.041](../02-domain-entities/principles/PD.PRINC.041-rhythm-over-confidence.md)
 
 **SoTA**: `current`
@@ -3484,23 +3502,23 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 
 ---
 
-### D.126: Problem Level: Worldview / Mastery / Systems {#d126-problem-level-worldview-mastery-systems}
+### D.126: Problem Level: Attention / Worldview / Mastery / Systems {#d126-problem-level-attention-worldview-mastery-systems}
 
-| Worldview Problem | Mastery Problem | Systems Problem |
-|---|---|---|
-| Wrong model of reality | Missing skills | Dysfunctional environment |
-| Fix: new distinctions, reframing | Fix: practice, training | Fix: redesign system |
-| "I don't understand WHY" | "I don't know HOW" | "The system blocks me" |
+| Attention Problem | Worldview Problem | Mastery Problem | Systems Problem |
+|---|---|---|---|
+| Environment/habit controls focus, not the agent | Wrong model of reality | Missing skills | Dysfunctional environment |
+| Fix: notice automatic behavior, ask "why", stop-moment | Fix: new distinctions, reframing | Fix: practice, training | Fix: redesign system |
+| "I'm swamped by urgency, never get to what matters" | "I don't understand WHY" | "I don't know HOW" | "The system blocks me" |
 
-**Typical Confusion**: Treating all problems as mastery problems ("I just need to try harder") when the root cause is at the worldview level (wrong model) or systems level (toxic environment).
+**Typical Confusion**: Treating all problems as mastery problems ("I just need to try harder") when the root cause is at the attention level (focus captured by environment), worldview level (wrong model), or systems level (toxic environment).
 
-**Why It Matters**: Correct diagnosis of problem level determines the intervention type. Wrong level = wasted effort. Three levels require three different response strategies.
+**Why It Matters**: Correct diagnosis of problem level determines the intervention type. Wrong level = wasted effort. Four levels require four different response strategies — and attention is the entry point: without it, work on worldview doesn't start (worldview is itself an object of attention).
 
 **Related Items**:
-- Formalization: [PD.FORM.041](../02-domain-entities/formalizations/PD.FORM.041-three-levels-of-problem-origin.md)
+- Formalization: [PD.FORM.041](../02-domain-entities/formalizations/PD.FORM.041-four-levels-of-problem-origin.md)
 
 **SoTA**: `current`
-- Basis: Post "Мы лечим не то место" (2025-08-18)
+- Basis: Post "Мы лечим не то место" (2025-08-18); attention level added per pilot decision 2026-08-16
 - Revision criterion: Would change if a more granular problem taxonomy is validated
 
 ---
@@ -3770,7 +3788,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 | «Как думать» | | «Как делать» |
 | Развиваются через интеллектуальные практики (чтение, письмо, различения) | | Развиваются через предметные практики (задачи, проекты, эксперименты) |
 
-**Подтипы прикладных навыков** (зависят от доминирующей роли по PD.ROLE.TRAJ.001):
+**Подтипы прикладных навыков** (зависят от доминирующей роли по PD.FORM.087):
 
 | Роль | Тип прикладных навыков | Примеры |
 |------|----------------------|---------|
@@ -3788,11 +3806,11 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 **Related Items**:
 - Distinction: [D.118](#d118-intellect-vs-applied-mastery-mode) — режимы развития (смежное, но D.118 про режимы, D.138 про типы навыков)
 - Formalization: [PD.FORM.006](../02-domain-entities/formalizations/PD.FORM.006-mastery-degrees.md) — степени мастерства (применимы к обоим типам)
-- Trajectory: [PD.ROLE.TRAJ.001](../02-domain-entities/roles/PD.ROLE.TRAJ.001-creator-trajectory.md) — ролевая траектория (определяет подтип прикладных)
+- Trajectory: [PD.FORM.087](../02-domain-entities/formalizations/PD.FORM.087-creator-role-trajectory.md) — ролевая траектория (определяет подтип прикладных)
 - SOP: [MIM.SOP.001](~/IWE/PACK-MIM/pack/mim/03-methods/MIM.SOP.001-tailor-assembly.md) — Портной использует это различение в шаге 5
 
 **SoTA**: `current`
-- Basis: PD.FORM.002 (направление 2 уже описывает ролевую траекторию внутри навыков), D.118 (два режима), PD.ROLE.TRAJ.001 (пять ролей с разными фокусами мастерства)
+- Basis: PD.FORM.002 (направление 2 уже описывает ролевую траекторию внутри навыков), D.118 (два режима), PD.FORM.087 (пять ролей с разными фокусами мастерства)
 - Revision criterion: Would change if a single skill-type model proves sufficient for personalization across all roles
 
 ---
@@ -3936,18 +3954,18 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 **Why It Matters:**
 1. **Разные слои лечения.** Проблема «нет регулярности» может быть: (а) не освоен M002 метод ученика → лечить методом; (б) нет ОРЗ в рабочем процессе → лечить культурой. Путать — значит чинить не тот слой.
 2. **Разная логика освоения.** Методы осваиваются последовательно (один на глубину за раз, по bottleneck). Элементы культуры встраиваются в существующую работу — не добавляются поверх, а меняют способ делать.
-3. **Полнота картины мастерства.** Ступень 4 «Дисциплинированный» требует оба слоя: и освоенные методы (M1-слот RCS), и устойчивую культуру работы (IWE как среда). Один без другого не даёт мастерства.
+3. **Полнота программы.** ЛР развивает и методы саморазвития, и способность работать с IWE, но эти учебные линии не превращаются в два обязательных поля RCS. Ступень 4 подтверждается двойным gate FORM.089; `cp.iwe` остаётся информационным срезом для рекомендаций.
 
 **Analogy:** Футболист и игра. Методы саморазвития = тренировки (бег, техника удара, физподготовка) — развивают игрока. 14 элементов = тактика и правила игры — определяют, как игрок действует на поле. Можно отлично тренироваться, но играть хаотично. И наоборот.
 
 **Related Items:**
 - Methods: [PD.METHOD.001–008](../03-methods/) — восемь методов саморазвития (M001–M008)
 - Formalization: [PD.FORM.082](../02-domain-entities/formalizations/PD.FORM.082-three-lifestyle-contexts.md) — три контекста жизни; Работа (контекст 2) связана с 14 элементами культуры (DP.M.008)
-- Formalization: [PD.FORM.080](../02-domain-entities/formalizations/PD.FORM.080-stage-direction-normative-matrix.md) — матрица ступеней; M1-слот = методы саморазвития, M2-слот = инструмент (культура работы IWE)
+- Formalization: [PD.FORM.080](../02-domain-entities/formalizations/PD.FORM.080-stage-direction-normative-matrix.md) — матрица ступеней и учебных линий; M1/M2 здесь являются рубриками содержания, не полями RCS
 
 **SoTA:** `current`
-- Basis: структура программы ЛР (M1/M2 слоты RCS FORM.089); различение «мастерство развития себя vs мастерство работы»; FPF Object ≠ Description ≠ Carrier применительно к уровням развития
-- Revision criterion: Would change if the program structure merges M1 and work-culture tracking into a single slot, or if empirical data shows the distinction does not predict different remediation paths
+- Basis: структура учебных направлений FORM.094; различение «мастерство развития себя vs мастерство работы»; FPF Object ≠ Description ≠ Carrier
+- Revision criterion: Would change if the program structure merges self-development practice and work-culture interventions, or if empirical data shows the distinction does not predict different remediation paths
 
 ## [D.143] Unified Style vs. Fragmented Style {#d143-unified-style-vs-fragmented-style}
 
@@ -3987,9 +4005,9 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 **Definition**: Both **universal guide** (docs) and **personal guide** (personal-guide) are projections from PACK-personal-development (SoT). They differ in personalization layer.
 
 - **Universal guide** (docs): method for everyone, no specific pilot binding, no RCS.
-- **Personal guide** (personal-guide): projection under specific pilot through RCS (stage, bottleneck, domain).
+- **Personal guide** (personal-guide): projection under specific pilot through current RCS (`current_stage`, `bottleneck_slice` and, when relevant, `stage5_transition_blocker`). Project domain and Person context are joined separately; supporting `cp.knw` and `cp.traj` may inform recommendations but are not a domain field or a hard gate.
 
-**Distinction Test**: Does the artifact use RCS-data (stage 1-5, bottleneck slot, domain) to filter/select content? → Personal. Generic method without RCS → Universal.
+**Distinction Test**: Does the artifact use current RCS data (`current_stage`, `bottleneck_slice`, optional `stage5_transition_blocker`) together with separately obtained project and Person context to filter or select content? → Personal. Generic method without personal context → Universal.
 
 **Anti-pattern**: editing personal guide based on universal and vice versa. Both derive from Pack, not from each other. Single SoT: PACK-personal-development.
 
@@ -4000,16 +4018,16 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 
 ## [D.146] Domain Activity vs. Marker Event {#d146-domain-activity-vs-marker-event}
 
-**Definition**: A **day of practice** is detected by activity in the relevant domain (`activity_domain IN ('practice','learning')`), NOT by occurrence of ritual marker events (`day_close`, `day_plan_closed`).
+**Definition**: A **day of practice** is detected by confirmed activity in the relevant domain (`activity_domain IN ('practice','learning')`), NOT by occurrence of ritual marker events. `RITUAL_MARKER_EVENT_TYPES = {day_plan_opened, day_open, day_plan_closed, day_close, week_plan_closed, month_plan_closed}` is explicitly excluded even if a producer assigned one of those events a learning-domain label.
 
-**Distinction Test**: For streak/M1 baseline computation — does the criterion require a ritual marker, or any activity in the domain? Marker-only → restrictive (under-counts true practice days). Domain-activity → permissive but accurate.
+**Distinction Test**: Для расчёта `bh.sys`/`bh.stb` — требует ли критерий ритуального маркера или учитывает подтверждённую активность в домене? Marker-only → занижает реальные дни практики. Domain-activity → считает практику, даже если ритуал закрытия пропущен.
 
-**Concrete bug fixed (WP-214 Ф10.5, 2026-05-11)**: Filter by `event_type IN ('day_close', 'day_plan_closed')` gave M1=1 for a user who had 4 actual practice days. Marker events are rare (4 events in 60 days), but practice activity in the domain spans many more days. Switched to `COUNT(DISTINCT DATE) WHERE activity_domain IN ('practice','learning')` → correct M1=4.
+**Concrete bug fixed (WP-214 Ф10.5, 2026-05-11)**: фильтр `event_type IN ('day_close', 'day_plan_closed')` дал индекс систематичности 1 при четырёх реальных днях практики. Переход на `COUNT(DISTINCT DATE) WHERE activity_domain IN ('practice','learning')` восстановил корректный поведенческий сигнал; в текущей схеме это источник для `bh.sys`/`bh.stb`, не значение `cp.*`.
 
-**Generalization**: For any streak-type metric (consecutive days, weekly cadence) the presence criterion must be **domain activity**, not ritual completion. Markers signal intent/closure, not the act of practice.
+**Generalization**: For any streak-type metric (consecutive days, weekly cadence) the presence criterion must be **domain activity**, not ritual completion. A day is counted once by calendar date when at least one non-marker event has the required `activity_domain`. Markers signal intent/closure, not the act of practice. This is the same event boundary used by PD.FORM.095: an artifact or other observation first becomes a classified domain event, and only then may feed `bh.sys`/`bh.stb`.
 
 **Related Items**:
-- Formalization: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §M1 baseline (rule operationalised here)
+- Formalization: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §12 `bh.sys` и `bh.stb`
 - WP-214 Ф10.5 (fix and handoff)
 
 ## [D.147] Four Natures of Personal AI {#d147-four-natures-of-personal-ai}
@@ -4029,15 +4047,19 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 
 **Key Claim**: «Большинство застряло на первой природе» — потому что она работает сразу, без вложений. Следующие три = инвестиция со сдвинутым горизонтом. Зеркало — единственная природа, которую автопилот дать не может.
 
+**Context as user capital**: Переход от Инструмента к Партнёру, Памяти и Зеркалу накапливает не просто историю сообщений, а пользовательский актив: решения, предпочтения, проверенные гипотезы и паттерны мышления. Этот актив должен храниться в форме, доступной и переносимой пользователем. Разрозненные вендорские чаты могут содержать ценность, но не дают надёжного владения ею.
+
+**Operational evidence (IWE seminar, 2026-08-08)**: участники описывали переход от разовых ответов к повторяемой работе, в которой ИИ помнит контекст, помогает увидеть пробелы и возвращает человеку его собственные паттерны. Это подтверждает нарастающий характер четырёх природ, но не превращает их в линейные технические ступени DP.D.289: один и тот же носитель может одновременно использоваться как Инструмент в одной работе и как Зеркало в другой.
+
 **Application для Навигатора (R27)**: на ступенях 1-2 — нарративный фрейм «зачем контекст»: «Сейчас ты используешь ИИ как инструмент. Партнёр требует одного шага — передать контекст задачи».
 
 **Related Items**:
 - Distinction: DP.D.046 (Экзоскелет ≠ Автопилот)
-- Source: WP-167 (D-035, пост 142, 2026-05-12)
+- Source: WP-167 (D-035, пост 142, 2026-05-12); семинар IWE 2026-08-08
 
 ## [D.148] Зрелость мировоззрения ≠ Мировоззрение {#d148-worldview-maturity-vs-worldview}
 
-**Distinction**: Слот W RCS называется «Зрелость мировоззрения», а не «Мировоззрение» — потому что измеряется не наличие мировоззрения (оно есть у каждого), а степень его зрелости: формализованность, проверяемость на реальных кейсах, устойчивость к рассогласованиям.
+**Distinction**: диагностический срез `cp.wld` оценивает зрелость мировоззрения, а не наличие мировоззрения. Мировоззрение есть у каждого; различаются его формализованность, проверяемость на реальных кейсах и устойчивость к рассогласованиям.
 
 | | Мировоззрение | Зрелость мировоззрения |
 |--|--|--|
@@ -4049,26 +4071,26 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 **Test**: «Можно ли проверить рассогласование этого взгляда на конкретном кейсе?» Нет → мнение, не зрелое мировоззрение.
 
 **Related Items**:
-- Slot W definition: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §4 W
+- Slice `cp.wld`: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §4
 - Distinction: distinctions.md (авторские) — «Мировоззрение ≠ Мнение» (D.FORM.097)
 - Source: WP-310 Ф-А (2026-05-15)
 
-## [D.149] Экзокортекс ≠ IWE/ОРЗ (именование слота M2) {#d149-exocortex-vs-iwe-orz}
+## [D.149] Экзокортекс ≠ управление IWE {#d149-exocortex-vs-iwe-orz}
 
-**Distinction**: Слот M2 RCS называется «Экзокортекс», а не «IWE/ОРЗ» — потому что слот описывает родовую концепцию (продолжение когнитивной системы), а не конкретные инструменты.
+**Distinction**: текущий RCS разделяет два информационных среза. `cp.exo` оценивает, использует ли человек внешнюю когнитивную систему как усилитель мышления; `cp.iwe` оценивает операционное управление конкретной средой IWE и её протоколами.
 
-| | IWE/ОРЗ | Экзокортекс |
+| | Управление IWE — `cp.iwe` | Экзокортекс — `cp.exo` |
 |--|--|--|
-| **Тип** | Имена конкретных инструментов | Родовое понятие (cognitive extension) |
-| **Стабильность** | Меняется при смене инструментов | Остаётся при любых инструментах |
-| **Слот M2** | Нет — привязывает к текущей реализации | Да — описывает суть измерения |
+| **Вопрос** | Насколько уверенно человек управляет репозиториями, ритуалами и инструментами IWE? | Насколько внешняя система действительно расширяет мышление, а не заменяет его? |
+| **Зависимость от реализации** | Меняется при смене среды и протоколов | Сохраняет родовой смысл при смене инструмента |
+| **Статус в ступени** | Информационный срез | Информационный срез |
 
-**Test**: «Если IWE заменить другим инструментом экзокортекса — изменится ли смысл слота M2?» Нет → слот описывает «Экзокортекс», не «IWE».
+**Test**: «Человек умеет запускать протоколы, но может ли объяснить и воспроизвести мыслительный ход без ответа модели?» Первое свидетельствует о `cp.iwe`, второе различает зрелый `cp.exo`.
 
 **Related Items**:
-- Slot M2 definition: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §4 M2
+- Slices `cp.iwe` и `cp.exo`: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §§2, 4
 - Concept: DP.D.046 «Экзоскелет ≠ Автопилот» (digital-platform)
-- Source: WP-310 Ф-А (2026-05-15)
+- Source: WP-310 Ф-А (2026-05-15), миграция RCS v5.0.1 (2026-08-25)
 
 ## [D.150] LR Focus vs. Out-of-Scope (Four Nodes) {#d150-lr-focus-vs-out-of-scope}
 
@@ -4098,82 +4120,74 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 - Distinction: [D.118](#d118-intellect-vs-applied-mastery-mode)
 - Source: WP-310 Ф-З (2026-05-15), DS-my-strategy commit 0ff66bc9
 
-## [D.151] Slice ≠ Slot (Срез vs Слот в контексте руководства) {#d151-slice-vs-slot}
+## [D.151] Slice ≠ Legacy/Curricular Slot {#d151-slice-vs-slot}
 
-**Definition**: В контексте персонального руководства и диагностики — «срез» (slice) и «слот» (slot) — разные понятия:
+**Definition**: `cp.*` в текущем RCS — тип диагностического среза с рубрикой, датой и уверенностью. «Слот W/M1–M4/IT/A» — термин прежней схемы; в FORM.094 M1–M4 допустимы только как учебные рубрики содержания. Датированная запись `cp.rhy = 3` — результат измерения среза, а не новый «слот».
 
-- **Слот (Slot)** — постоянная характеристика в структуре модели (cp.rhy, cp.wld, cp.skl, cp.iwe, cp.int, cp.agt): именованное место, которое всегда присутствует в профиле
-- **Срез (Slice)** — диагностический инструмент, сделанный в конкретный момент: снимок значения слота в точке времени. Срез устаревает; слот остаётся.
+| | Cp-срез | Legacy/учебный слот |
+|--|---------|----------------------|
+| **Назначение** | Проверить потенциал по рубрике | Сгруппировать содержание либо описать прежнюю схему |
+| **Пример** | `cp.rhy`, `cp.wld`, `cp.skl` | W, M1, M2, M3, M4, IT, A |
+| **В формуле ступени** | Стержневые `cp.*` участвуют по FORM.089 | Не участвует |
+| **В руководстве** | `cp_checks: [cp.rhy]` с актуальным значением из assessment | M1–M4 могут быть рубриками разделов |
 
-| | Слот | Срез |
-|--|------|------|
-| **Существование** | Постоянное — часть структуры профиля | Временное — снимок момента |
-| **Пример** | cp.rhy — слот «систематичность» | cp.rhy = 3 (2026-05-15) — срез в этот день |
-| **Устаревает?** | Нет — структура стабильна | Да — следующий срез может дать другое значение |
-| **В руководстве** | frontmatter `cp_check: cp.rhy` | конкретное значение в assessment |
+**Distinction Test**: «Есть ли у кода нормативная рубрика `cp.*` в FORM.089?» Да → текущий диагностический срез. «Это W/M1–M4 для выбора темы?» → учебный ярлык, не поле RCS.
 
-**Distinction Test**: «Изменится ли это при следующей диагностике?» Нет → слот (структура). Да → срез (снимок).
-
-**Why It Matters**: при проектировании подразделов руководства frontmatter содержит `cp_check` (ссылку на слот), а не конкретное значение (срез). Смешение → руководство привязывается к конкретной диагностике вместо структуры.
+**Why It Matters**: смешение создаёт две несовместимые формулы ступени и позволяет потребителю обходить актуальные `bh.*`/`cp.*`.
 
 **Related Items**:
-- Method: [PD.METHOD.032](../03-methods/PD.METHOD.032-guide-section-template-v4.md) — frontmatter-якоря используют слоты, не срезы
+- Method: [PD.METHOD.032](../03-methods/PD.METHOD.032-guide-section-template-v4.md) — frontmatter-якоря ссылаются на `cp.*`
 - Formalization: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md)
-- Distinction: [D.152](#d152-node-axis-slice-characteristic) — четыре роли концептов в модели
+- Distinction: [D.152](#d152-node-axis-slice-characteristic)
 
-## [D.152] Node / Axis / Slice / Characteristic (Четыре разных взгляда) {#d152-node-axis-slice-characteristic}
+## [D.152] Node / Axis / bh-Characteristic / cp-Slice / Graduate Characteristic {#d152-node-axis-slice-characteristic}
 
-**Definition**: Четыре разных вопроса о модели развития Созидателя, каждый отвечается своим понятием:
-- **Node (Узел)** — *что* развивается (компонент модели Созидателя: мастерство, мировоззрение, IWE, …)
-- **Axis (Ось)** — *по какой шкале* измеряется развитие (систематичность, зрелость мировоззрения, ритм)
-- **Slice (Срез)** — диагностический инструмент для конкретной оси на конкретном узле в конкретный момент
-- **Characteristic of a graduate (Характеристика выпускника)** — наблюдаемая черта *после* прохождения ступени
+**Definition**: Пять разных вопросов модели развития требуют пяти понятий:
 
-**Distinction Test**:
-- При вопросе «является ли X Y?» — уточнить, на какой из четырёх вопросов X отвечает: «что развивается / по какой шкале / как измеряем / каков результат».
-- Один объект может играть несколько ролей (например, W выступает и как срез, и как характеристика), но роли — не синонимы.
+| Вопрос | Понятие | Пример |
+|--------|---------|--------|
+| Что развивается? | Узел | Мастерство саморазвития |
+| В каком направлении растёт? | Ось | Мировоззрение / Мастерство |
+| Что автоматически наблюдается во времени? | `bh`-характеристика | `bh.sys`, `bh.inv` |
+| Что Диагност оценивает по рубрике сейчас? | `cp`-срез | `cp.rhy`, `cp.wld` |
+| Какое свойство должно проявиться у Проактивного? | Характеристика профиля | ясность, агентность, способность производить |
 
-| Вопрос | Понятие |
-|--------|---------|
-| Что развивается? | Узел |
-| По какой шкале? | Ось |
-| Как измеряется (сейчас)? | Срез |
-| Каков наблюдаемый результат ступени? | Характеристика выпускника |
+**Distinction Test**: спросить, объект является частью системы, направлением роста, автоматическим рядом событий, диагностической оценкой или нормативным результатом. Один факт может быть свидетельством для нескольких представлений, но не превращает их друг в друга.
 
-**Typical Confusion**: трактовать «срез» (W, M1…) как синоним «узла» — теряется различение между *что развивается* и *как измеряется*; или трактовать Agency как узел, когда это gate-характеристика.
+**Typical Confusion**: считать коммит значением `cp.*`, объявлять `cp.agt` узлом или возвращать W/M1–M4 в FORM.089 как поля.
 
-**Why It Matters**: одна и та же буква (W, M1, …) выполняет разные роли в FORM.089. Без 4-стороннего различения модель схлопывается до «список букв» и теряет диагностическую точность.
+**Why It Matters**: разделение удерживает независимость Аттестатора и Диагноста и не смешивает программу воздействия с измерением результата.
 
 **Related Items**:
 - Form: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §1
 - Distinctions: [D.139](#d139-system-vs-characteristic), [D.140](#d140-characteristic-vs-measure-vs-value-vs-potential), [D.141](#d141-system-vs-role)
 - SoTA: `current` — formalized 2026-05-15 (commit a52da23)
-- Revision criterion: изменится, если четыре вопроса окажутся сводимыми к меньшему числу (например, ось и срез всегда совпадают).
+- Revision criterion: изменится, если два из пяти вопросов окажутся операционально неразличимыми без потери воспроизводимости.
 
 ## [D.153] Agency как Gate (условие перехода) ≠ Developmental Node {#d153-agency-as-gate-vs-developmental-node}
 
-**Definition**: **Agency** в модели Созидателя — *конъюнктивный gate* для переходов ступеней, а **не** самостоятельный узел развития. Конкретно: переход Дисциплинированный→Проактивный требует `W ≥ 4 AND A ≥ 4 AND stage_raw ≥ 4` — A (агентность) входит как один из трёх конъюнктов, не как самостоятельная цель обучения.
+**Definition**: **Agency** в модели Созидателя — условие специального перехода 4→5, а не самостоятельный узел развития. В составном RCS-gate агентность представлена свежим срезом `cp.agt ≥ 4`; в метрическом gate PD.FORM.093 — обязательной характеристикой `agency_idx ≥ 4`. Полный переход подтверждается только конъюнкцией: свежий RCS-gate `bh + cp` (четыре стержневых cp-среза и `cp.agt`) AND свежий метрический профиль пяти обязательных характеристик AND свежее подтверждённое изменение охвата ≥2. Прежнее упрощение до трёх скалярных величин больше не применяется.
 
 **Distinction Test**:
-- Можно ли обучать этому отдельно, через специальный метод? (Да → узел; Нет → gate)
-- Мастерство (M1) — да, обучается конкретным методом. Мировоззрение (W) — да, тренируется рефлексией. Agency — нет, проявляется *через* узлы (поведенческие следы в M1-M4 событиях).
+- Можно ли обучать этому отдельно, через специальный метод? (Да → вероятный узел.) Если признак только измеряет проявление результатов других узлов и блокирует конкретный переход, это gate, а не узел.
+- Мастерство саморазвития и мыслительное мастерство развиваются методами. Agency не является отдельным узлом: она проявляется в действиях и проверяется независимыми `bh.agn`, `cp.agt` и `agency_idx`.
 
 | Узел | vs. | Gate |
 |------|-----|------|
-| Имеет собственный метод развития | | Проявляется через другие узлы |
-| Обучаем в изоляции | | Измеряем только через узлы |
-| Пример: M1 (собранность), W (зрелость мировоззрения) | | Пример: Agency, конъюнктивный gate ступени |
+| Имеет собственный метод развития | | Не задаёт самостоятельного содержания обучения |
+| Обучаем в изоляции | | Измеряется через поведенческие и диагностические свидетельства |
+| Пример: мастерство саморазвития, мыслительное мастерство | | Пример: `cp.agt` и `agency_idx` как разные измерительные условия перехода 4→5 |
 
-**Typical Confusion**: включать Agency наряду с W/M1-M4/IT как «ещё один узел для развития», затем проектировать отдельный «модуль агентности». Результат — категориальная ошибка: нечего тренировать в изоляции; Agency возникает из делания.
+**Typical Confusion**: включать Agency наряду с узлами Пилота как «ещё один узел для развития», затем проектировать отдельный «модуль агентности». Результат — категориальная ошибка: агентность возникает из самостоятельного действия в реальных задачах.
 
-**Why It Matters**: последствия для UI/диагностики — Agency не показывается как срез рядом с другими; показывается как *gate-индикатор* рядом со ступенью. Последствия для программы — нет отдельного «модуля Agency»; A измеряется по поведенческим следам в событиях M1-M4.
+**Why It Matters**: интерфейс показывает `cp.agt` как transition blocker и `agency_idx` как обязательную характеристику профиля, сохраняя их разные измерительные роли. Последствия для программы — нет отдельного «модуля Agency»; агентность измеряется по поведенческим и диагностическим свидетельствам практики.
 
 **Related Items**:
 - Form: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §1, §5.2 (тройной gate Д→П)
 - Distinction: [D.152](#d152-node-axis-slice-characteristic)
 - Characteristic: [PD.CHR.001](../02-domain-entities/characteristics/PD.CHR.001-characteristics.md) — Agency (CHR.K.001)
 - SoTA: `current` — fixed 2026-05-15 (commit a52da23)
-- Revision criterion: изменится, если найден специальный метод обучения Agency, отличный от M-методов.
+- Revision criterion: изменится, если найден воспроизводимый самостоятельный метод развития Agency, не сводимый к практике других узлов.
 
 ## [D.154] IWE Operation ≠ IWE Creation {#d154-iwe-operation-vs-iwe-creation}
 
@@ -4228,25 +4242,25 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 - Formalization: [PD.FORM.078](../02-domain-entities/formalizations/PD.FORM.078-strategic-position-playbooks.md)
 - SoTA: `current` — Basis: Fleeting-note 2026-05-15
 
-## [D.156] Ступень = режим поведения (4 индикатора) ≠ самооценка {#d156-stage-as-behavior-mode}
+## [D.156] Ступень = подтверждённый профиль ≠ самооценка {#d156-stage-as-behavior-mode}
 
-**Ступень** определяется объективными поведенческими прокси, не субъективным ощущением:
+**Ступень** определяется композицией независимых свидетельств, а не ощущением и не четырьмя выбранными прокси:
 
-| Индикатор | Прокси-переменная | Pack-привязка |
-|-----------|-------------------|---------------|
-| Защищённый слот ≥3 нед подряд | cp.rhy | PD.FORM.089 |
-| Методы на уровне «умею», не «слышал» | cp.skl | PD.FORM.089 |
-| Рабочие продукты за последние 2 нед | bh.met | PD.FORM.089 |
-| Обратная связь из среды | bh.sys | PD.FORM.089 |
+| Слой | Что даёт | Ограничение |
+|------|----------|-------------|
+| 7 характеристик `bh.*` Аттестатора | Поведенческий сигнал по событиям | Не видит глубину и не присваивает ступень один |
+| 13 срезов `cp.*` Диагноста | Свежий профиль потенциала; четыре стержневых для ст.1–4 | Не копируется из `bh.*`; требует рубрики и уверенности |
+| PD.FORM.093 для перехода 4→5 | Пять обязательных характеристик + реальное изменение | Добавляется только к полному RCS-gate ступени 5 |
 
-Применение в R28 (Диагност): 4 индикатора = объективные прокси, заменяющие самодекларацию. Смещение: намерения → инфраструктура.
+Self-report допустим как один из явно маркированных источников, но не как окончательное решение. Неполные или просроченные данные дают `indeterminate`, а не угаданную ступень.
 
-**Distinction Test**: «Как определяется ступень?» По ощущению («я чувствую себя дисциплинированным») → самооценка (ненадёжно). По 4 поведенческим прокси → режим поведения (измеримо).
+**Distinction Test**: «Можно ли воспроизвести решение из свежих `bh.*`, `cp.*` и, для ступени 5, FORM.093?» Нет → это мнение или неполная оценка. Да → подтверждённый профиль.
 
 **Related Items**:
-- Formalization: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §6.1
-- Role: MIM.R.009 (Диагност) — использует 4 индикатора как основу диагностики
-- Source: commit 5bd37f5, §6.01 «5 ступеней развития», 2026-05-17
+- Formalization: [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §§5–6, 12
+- Formalization: [PD.FORM.093](../02-domain-entities/formalizations/PD.FORM.093-graduate-characteristics-catalog.md)
+- Role: MIM.R.009 (Диагност) — подтверждает `cp.*` и разбирает расхождения
+- Source: commit 5bd37f5; миграция RCS v5.0.1, 2026-08-25
 
 ## [D.157] Проект системного саморазвития ≠ курс с дедлайном {#d157-systemic-self-development-project-vs-course}
 
@@ -4303,7 +4317,7 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 
 **Distinction Test**: «Если убрать всех людей из мира, эта вещь продолжит существовать?» Да → материальный объект. Нет (исчезнет вместе с носителями знания) → описание.
 
-**Граница частных случаев**: документ-носитель (бумажный лист, файл на диске) — материальный объект; содержание документа — описание. Книга и текст книги — разные сущности. Программа на диске и поведение программы — разные сущности.
+**Граница частных случаев**: документ-носитель (бумажный лист, файл на диске) — материальный объект; содержание документа — описание. Книга и текст книги — разные сущности. Программа на диске и поведение программы — разные сущности. Партитура (материальный носитель с описанием) и музыка как звучащая система (колебания воздуха при исполнении) — разные сущности: партитура описывает то, что должно произойти, музыка возникает в момент исполнения.
 
 **Why It Matters**: При обсуждении систем критично знать, говорим мы о самой системе или о её модели. Путаница ведёт к ложным выводам: «изменил спецификацию = изменил систему» (нет, изменил только описание). Метод-следствие: вопрос-якорь «**описание чего?**» (PD.METHOD.035) — для любого утверждения проверять, относится оно к объекту или к описанию объекта.
 
@@ -4444,14 +4458,18 @@ This is a **modular** distinction (FPF A.7: by carrier — what carries the agen
 **Definition:** В системе индикаторов прогресса (RCS, scorecard, OKR-набор) сосуществуют
 два класса:
 
-- **Mandatory (стержневой)** — входит в агрегат `min()` для `confirmed_stage`, блокирует
-  gate перехода. Просадка стержневого индикатора → блокирует ступень.
+- **Core mandatory (стержневой основной)** — входит в агрегат `core_cp_floor`, который
+  вместе с поведенческими характеристиками ограничивает `recommended_stage` для
+  переходов 1→2, 2→3 и 3→4. Просадка основного среза блокирует соответствующий gate.
+- **Special mandatory (специальный стержневой)** — не входит в `core_cp_floor`, а
+  проверяется в своём переходе. В текущей модели `cp.agt` является отдельным условием
+  только для специального тройного gate 4→5 вместе с профилем FORM.093.
 - **Informational (рекомендательный)** — виден в профиле, используется Портным/ролями
   для адаптивных рекомендаций, **но не блокирует** gate. Просадка → триггерит
   рекомендацию, не блокирует.
 
 **Distinction Test:** «Если индикатор просядет на 1 балл — это блокирует ступень/уровень?»
-- Да → mandatory.
+- Да → core mandatory или special mandatory; нужно указать конкретный gate.
 - Нет, только триггерит рекомендацию → informational.
 
 **Граница:** Один и тот же индикатор может перейти между классами при ревизии модели
@@ -4519,57 +4537,43 @@ operational-оси измеряет факт освоения; имя стади
 
 ---
 
-## [D.167] Two-Gate vs Three-Gate Graduation Model {#d167-two-gate-vs-three-gate-graduation}
+## [D.167] Special Triple Gate LR 4→5 ≠ Double Gate RR Master {#d167-two-gate-vs-three-gate-graduation}
 
-**Двойной gate (Д→П, программа ЛР):** метрики + мировоззрение.
-**Тройной gate (П→М, программа РР Мастера):** метрики + шедевр + резидентура.
+**Тройной gate ЛР 4→5:** (1) составной RCS-gate `bh + cp` со свежими четырьмя стержневыми cp-срезами и условным `cp.agt`; (2) свежий ≤8 суток метрический профиль пяти обязательных характеристик, каждая ≥4, с уверенностью не ниже medium; (3) подтверждённое изменение охвата ≥2 с уверенностью не ниже medium, причём изменение и диагностика не старше 3 месяцев.
+
+**Двойной gate выпуска РР-Мастер (PD.FORM.109 §4):** (1) `metric_gate_master`, куда уже входят предъявленный шедевр и остальные обязательные характеристики; (2) `formal_defense_gate`, куда входят завершённая резидентура и решение методсовета.
 
 ### Контекст
 
-Gate перехода между ступенями программы развития — **не одна модель**. Структура gate зависит от ступени.
+Gate перехода между ступенями программы развития — не универсальная формула. Число верхнеуровневых конъюнктов зависит от того, как конкретная программа группирует свидетельства.
 
-| Программа | Переход | Gate-модель | Оси |
-|-----------|---------|-------------|-----|
-| ЛР | Дисциплинированный → Проактивный | **Двойной** (PD.FORM.080 §7.1) | (1) метрики 10ч/нед, все методы; (2) мировоззрение — 3 признака: «мир-система», agency, осознанность ролей |
-| РР Мастера | Профессионал → Мастер | **Тройной** (PD.FORM.109) | (1) метрики (5 gate-характеристик baseline ст. 6); (2) шедевр — внешний WP `MIM.WP.002`; (3) резидентура — cohort socialization |
+| Программа | Переход | Gate-модель | Состав |
+|---|---|---|---|
+| ЛР | 4→5 (Дисциплинированный → Проактивный) | **Тройной** | RCS `bh + cp`; профиль пяти характеристик; реальное изменение охвата ≥2 |
+| РР Мастера | Профессионал → Мастер | **Двойной** | `metric_gate_master`; `formal_defense_gate` |
 
-### Тест применимости при дизайне новой программы
+### Тест различения
 
-> «Какой gate перехода между ступенями использовать — двойной или тройной?»
+Сначала назвать программу и точный переход, затем проверить состав и свежесть каждого конъюнкта. Одинаковые слова «метрики», «артефакт» или «защита» не делают gate взаимозаменяемыми: в РР шедевр уже вложен в метрическую часть, а резидентура — в формальную защиту; в ЛР изменение охвата ≥2 остаётся отдельным конъюнктом.
 
-Зависит от трёх факторов:
-1. **Внешняя видимость результата** — выше → требует внешне-наблюдаемого WP
-2. **Передача культуры** — требуется на верхних ступенях, не требуется на нижних
-3. **Частота прохождения** — Master gate проходят ~раз в жизни, Дисциплинированный — ежемесячно
+### Failure modes
 
-| Ступень | Видимость | Передача культуры | Частота | Gate |
-|---------|-----------|-------------------|---------|------|
-| Низкие (Д) | Внутренняя | Нет | Высокая | Двойной |
-| Высшие (М) | Внешняя | Да | Низкая | Тройной |
-
-### Failure modes при одно-осевом gate
-
-| Что only | Симптом |
-|----------|---------|
-| Метрический only | «Человек-марафонец», но не создал ничего значимого |
-| Шедевр only | «Один-раз-успех», нет устойчивого воспроизводства |
-| Резидентура only | «Социальная фигура без собственной работы» |
-
-### Применимо к
-
-- Дизайн программ ЛР / РР / Просветительского развития (Backlog B-002)
-- Gate-модели для ролевых траекторий
-- Дополняет дугу мировоззрения программы (PD.FORM.087) — gate-модель как **механика проверки перехода**
+| Неполная проверка | Ошибка |
+|---|---|
+| Только RCS | Ложное присвоение ступени 5 без полного переходного профиля и внешнего изменения |
+| Только профиль | Устойчивый перформанс принят за переход без подтверждённого изменения |
+| Только реальное изменение | Единичный успех принят за зрелый профиль Проактивного |
+| Перенос шедевра или резидентуры из РР в ЛР | Чужой gate создаёт избыточную блокировку программы ЛР |
 
 ### Связи
 
-- **uses:** PD.FORM.080 §7.1 (двойной gate Д→П)
-- **uses:** PD.FORM.109 (тройной gate выпускника Мастера)
-- **see_also:** MIM.WP.002 (шедевр как внешний work product)
+- **uses:** [PD.FORM.080](../02-domain-entities/formalizations/PD.FORM.080-stage-direction-normative-matrix.md) §7.1, [PD.FORM.089](../02-domain-entities/formalizations/PD.FORM.089-learner-rcs.md) §5.2 и [PD.FORM.093](../02-domain-entities/formalizations/PD.FORM.093-graduate-characteristics-catalog.md) §7 — gate ЛР 4→5
+- **uses:** [PD.FORM.109](../02-domain-entities/formalizations/PD.FORM.109-professional-graduate.md) §4 — двойной gate выпуска РР-Мастер
+- **see_also:** MIM.WP.002 (шедевр) и MIM.FMT.003 (резидентура)
 - **related_distinctions:** D.018 (Mastery Level vs Learning Stage), D.162 (Квалификация ≠ Роль)
 
-**SoTA:** `current` — FPF-derived distinction
-- Revision criterion: Would change if evidence shows that gate models cannot be differentiated by stage
+**SoTA:** `current` — синхронизировано с активными формулами PD.FORM.089/.093/.109 2026-08-25.
+- Revision criterion: изменится, если активная композиция одного из gate будет пересобрана в соответствующей формализации.
 
 
 ---
@@ -4806,9 +4810,9 @@ Gate перехода между ступенями программы разв�
 | «помоги с собой» (ЛР, мировоззрение, «зачем я») | Личностное развитие | R27 Навигатор |
 | «помоги с командой» (РР, оргструктура, рабочий хаос) | Рабочее развитие | Менеджер оргразвития |
 
-**Программа** = набор методов, обещаний, артефактов, доступный со ступени N (cp-профиль). Программа РР доступна со ступени 2+ при наличии рабочего контекста.
+**Программа** = набор методов, обещаний и артефактов с отдельным условием входа. К рабочему запросу и отдельным методам РР можно обратиться раньше, но формальное зачисление и старт программы РР доступны только после подтверждённой ступени 5 и повторной проверки готовности по PD.FORM.089 §5.2.
 
-**Маршрутизация:** триггер-фраза в запросе → role-prefix → нужная роль. Пересечение на средних ступенях (3-4) — нормально (обе роли применимы, пилот выбирает).
+**Маршрутизация:** триггер-фраза в запросе → role-prefix → нужная роль. На ступенях 3–4 обе сопровождающие роли могут быть применимы к текущей работе, но это ранняя поддержка, а не зачисление в РР. После допуска на ступени 5 пилот отдельно фиксирует старт программы.
 
 **Тест границы:** «если подопечный завтра запросит другое, какая роль возьмёт запрос — та же или другая?»
 - Другая → граница не по уровню мастерства, а по программе.
@@ -4875,5 +4879,474 @@ Gate перехода между ступенями программы разв�
 **Связанные принципы и режимы отказа:**
 - [PD.PRINC.039](../02-domain-entities/principles/PD.PRINC.039-lifestyle-as-method-set.md) — стиль как инженерная совокупность методов
 - [PD.FAIL.071](../05-failure-modes/PD.FAIL.071-method-collecting-without-culture.md) — коллекционирование методов без изменения стиля (обратная крайность)
+
+---
+
+## [D.181] Опыт ≠ Владение методом + SOTA {#d181-experience-vs-professional}
+
+**Источник:** установочная встреча практикума «Системное саморазвитие», 14 июня 2026.
+
+- **Опыт (А):** выполнял задачу многократно, не осознавая, каким методом. Результат воспроизводим в привычных условиях, но субъект оказывается заложником устаревающего ремесла («лучший извозчик, когда все пересаживаются на автомобили»).
+- **Владение методом + SOTA (Б):** осознаёт, что действует методом; знает текущее лучшее в области (State of the Art) и переходит на него при изменении стандарта.
+- **Разрыв:** опытный участник может не уметь назвать, ЧЕМ именно он пользуется. Профессионал не только делает, но и формализует: «я применяю метод X версии Y».
+- **Ловушка экспертизы:** большой опыт создаёт иллюзию мастерства. Если метод устарел, объём опыта его применения не компенсирует.
+
+**Паттерн-тест:** «Может ли человек назвать свой текущий метод и его SOTA?»
+- Нет: опыт без метода.
+- Да: владение методом (независимо от объёма опыта).
+
+**Связанные различения:**
+- [D.007] Method vs. Skill — навык ≠ метод
+- [D.173] Мастерство (роль) ≠ Степень мастерства (характеристика)
+
+---
+
+## [D.182] Личное ≠ Рабочее ≠ Исследовательское развитие {#d182-personal-vs-work-vs-research-development}
+
+**Источник:** установочная встреча практикума «Системное саморазвитие», 14 июня 2026.
+
+Три типа развития, различающихся по отношению к SOTA:
+
+| Тип | Отношение к SOTA | Описание | Программа |
+|-----|-----------------|----------|-----------|
+| **Личное (ЛР)** | SOTA не обязателен | Взять себя под осознанный контроль доступными методами. Цель: ликвидировать хаос, сформировать стиль | ЛР |
+| **Рабочее (РР)** | Освоить текущий SOTA | Находить и применять лучший существующий метод в конкурентной среде | РР |
+| **Исследовательское (ИР)** | Создать новый SOTA | Работа на фронтире; ставить «шкуру на кон»; риск ошибки неотъемлем | ИР |
+
+**Ключевое:** три типа не образуют иерархию «сначала личное, потом рабочее». Это разные деятельности с разным отношением к знанию. Человек может одновременно быть в личном и исследовательском развитии.
+
+**Паттерн-тест:** «Организую себя доступным методом / нахожу лучший существующий метод / создаю не-существующий метод?»
+
+**Связанные различения:**
+- [D.181] Опыт ≠ Владение методом + SOTA
+- [PD.FORM.087] Дуга нарратива программы ЛР
+
+---
+
+## [D.183] «Знаю, но не делаю» ≠ «Умею, но не делаю» {#d183-know-but-dont-vs-can-but-dont}
+
+**Источник:** занятие 2 практикума «Системное саморазвитие», 28 июня 2026.
+
+Одинаковая жалоба «не делаю» имеет два разных корня и два разных способа устранения. Их смешение ведёт к неверному лечению.
+
+| | «Знаю, но не делаю» | «Умею, но не делаю» |
+|---|---|---|
+| **Что есть** | Декларативное знание (прочитал, понял) | Навык (могу сделать, если сяду) |
+| **Чего нет** | Навыка — на деле не умею | Регулярности — не входит в обиход |
+| **Корень** | Знание не скомпилировано в мастерство | Действие не встроено в стиль жизни/работы (не стало автоматом S1) |
+| **Чем устраняется** | Практикой: осознанные (S2) повторы → навык | Встраиванием в ритм и среду: повторение до перехода S2 → S1 |
+| **Аналог в паке** | PD.FAIL.055 (знание без компиляции) | PD.PRINC.039 (стиль жизни = набор методов); миграция S2→S1 (D.061) |
+
+**Distinction Test:** Если попросить сделать это прямо сейчас, получится?
+- Нет → «знаю, но не делаю»: нет навыка (корень — не умею).
+- Да, но в жизни всё равно не делаю → «умею, но не делаю»: нет стиля жизни, в который действие встроено.
+
+**Почему важно:** диагностическая ошибка дорого стоит. Лечить отсутствие навыка ритмом — бесполезно (нечего ставить на автомат). Лечить отсутствие стиля жизни новым курсом — тоже мимо (навык уже есть, проблема в обиходе). Пример из жизни: умеешь ездить на велосипеде, но не ездишь — это «умею, но не делаю» (нет в стиле жизни), а не «не умею».
+
+**Связанные различения:**
+- [D.061] Automatic Attention (S1) vs. Conceptual Attention (S2)
+- [PD.FAIL.055] Накопление знания без компиляции
+- [PD.PRINC.039] Стиль жизни как набор методов
+- [PD.FORM.042] Компиляция как строительство нейромаршрутов
+
+**SoTA**: `current`
+- Revision criterion: изменится, если двухуровневая модель «навык / обиход» будет вытеснена более точной диагностикой режимов «не делаю».
+
+---
+
+## [D.184] Учтённое время ≠ Инвестированное время {#d184-accounted-vs-invested-time}
+
+**Источник:** занятие 2 практикума «Методы саморазвития», 29 июня 2026 — блок «Учёт времени», диалог с Александром.
+
+Трекер фиксирует физический факт (сколько времени потрачено). Но категоризация — «я инвестировал это время или просто потратил?» — отдельный аналитический слой поверх факта.
+
+| | Учтённое время | Инвестированное время |
+|---|---|---|
+| **Что такое** | Физический факт: столько-то минут на активность X | Оценка качества: это время создало будущую ценность или нет? |
+| **Кто фиксирует** | Трекер, автоматически или вручную | Агент, через рефлексию или анализ данных |
+| **Когда | В момент активности | После — через результаты, которые дала активность |
+| **Тест** | «Сколько я потратил на X?» | «X было инвестицией или расходом?» |
+
+**Ключевое следствие:** метод (в том числе SOTA-метод), освоенный однажды, при последующем применении становится «потраченным» временем (применяю готовый навык), а не «инвестированным» (учусь). Момент инвестиции — во время освоения. После компиляции навыка — это уже эксплуатация.
+
+**Связанные различения:**
+- [PD.METHOD.001] Time Accounting — метод учёта; учтённое время — его выход
+- [D.183] «Знаю, но не делаю» ≠ «Умею, но не делаю»
+
+**SoTA**: `current`
+- Revision criterion: появление более точного критерия разграничения «инвестиция в навык» vs «применение навыка» с эмпирической валидацией.
+
+---
+
+## [D.185] Хранение ≠ Метод-исполнения ≠ Отображение (три независимые оси руководства) {#d185-storage-execution-display}
+
+**Источник:** WP-149 Ф1, PD.WP.019, git diff PACK-personal `d340162`, 2026-06-30.
+
+Персональное руководство (PD.WP.019) состоит из трёх независимых осей:
+
+1. **Хранение**: где живут исходные данные (PACK-personal как source-of-truth)
+2. **Метод-исполнения**: как руководство собирается (render-engine — local assembly или cloud)
+3. **Отображение/поверхность**: где пилот видит результат (personal-guide repo, guide.system-school.ru, табло)
+
+**Следствие:** «Хранить в PACK» ≠ «обрабатывать в PACK» ≠ «показывать через PACK». Каждая ось может иметь свою топологию (суверенная / гибридная / облачная) независимо. Применимо к любой Knowledge-Infrastructure с производством, хранением и доставкой знания.
+
+**Тест:** «Можно ли сменить способ отображения без изменения места хранения?» Да — оси независимы.
+
+**Связанные различения:**
+- DP.D.172 (платформенная версия трёхосевой модели, PACK-digital-platform, pending)
+- DP.D.176 (учебный контент ≠ операционный контент — смежное различение о содержимом, не о трёх осях)
+
+**SoTA**: `current`
+- Revision criterion: появление единой платформы рендеринга, где хранение/метод-исполнения/отображение перестанут быть независимо конфигурируемыми осями.
+
+---
+
+## [D.186] «Не ниже N» в нормативном профиле ≠ точка-цель {#d186-not-below-n-vs-point-target}
+
+**Источник:** WP-151 Ф20 правки пилота, session-close 2026-07-06.
+
+Нормативный профиль степени квалификации задаёт требование через нижнюю границу («не ниже N»), не через точку-цель («ровно N») и не через диапазон.
+
+| | «Не ниже N» (нижняя граница) | «Ровно N» (точка-цель) |
+|---|---|---|
+| **Верхняя граница** | Открытая — более высокое значение ОК | Фиксированная — отклонение вверх = пересмотр |
+| **Смысл** | Минимальная достаточность | Точное соответствие |
+| **Применение** | Квалификационные матрицы, SLO | Нормативы с жёсткой upper bound |
+| **Тест** | «Результат ≥ N → профиль выполнен» | «Результат = N → профиль выполнен» |
+
+**Следствие:** деятель с характеристикой выше N не требует пересмотра профиля — «не ниже» не означает «не выше». Это одностороннее ограничение снизу.
+
+**Применимо к:** SLA/SLO-матрицам, квалификационным матрицам (PD.FORM.107), онбординг-чеклистам с минимальными требованиями к прохождению.
+
+**Связанные различения:**
+- [D.187] Надёжность ≠ «иногда хорошо» — смежный концепт о природе стабильного результата
+- PD.FORM.107 — нормативная матрица (конкретизация)
+
+**SoTA**: `current`
+- Revision criterion: появление контекста, в котором нормативный профиль требует двусторонней границы (диапазона), а не односторонней нижней.
+
+---
+
+## [D.187] Надёжность ≠ «иногда хорошо»: надёжность = низкая дисперсия {#d187-reliability-vs-occasional-excellence}
+
+**Источник:** WP-151 Ф20 правки пилота, session-close 2026-07-06.
+
+Признак степени «Практикующий» — надёжность. Надёжность — это не максимальное значение результата, а стабильное воспроизведение результата выше нормы с низкой дисперсией.
+
+| | Надёжность | «Иногда хорошо» (осцилляция) |
+|---|---|---|
+| **Признак** | Стабильное воспроизведение ≥ нормы | Пики отличных + провалы ниже нормы |
+| **Дисперсия** | Низкая — разброс в допустимых пределах | Высокая — большой диапазон значений |
+| **Тест** | «9/10 случаев в допустимом диапазоне?» | «Бывает отлично, бывает плохо?» |
+| **Квалификационный статус** | Практикующий | Случайный (с высоким потолком) |
+
+**Тест различения:**
+- «Деятель производит требуемый результат в 9/10 случаев, но с большим разбросом» → НЕ Практикующий (нет надёжности)
+- «Производит в 9/10 и разброс в допустимых пределах» → Практикующий
+
+**Аналог из SRE:** reliability = low variance, not peak performance. Высокий максимальный uptime при частых провалах ≠ reliable system.
+
+**Связанные различения:**
+- [D.186] «Не ниже N» — нижняя граница нормативного профиля (дополняет: то, что «не ниже» D.186, должно выдерживаться с низкой дисперсией D.187)
+- PD.FORM.003 — ступени зрелости Ученика (надёжность как признак Практикующего)
+- PD.FORM.105 — степени квалификации
+
+**SoTA**: `current`
+- Revision criterion: появление модели зрелости, в которой отдельно нормируются среднее и дисперсия (сейчас D.186+D.187 дают только качественное разграничение).
+
+---
+
+## [D.188] Жанровая гипотеза ≠ Аудиторная гипотеза (диагностика провала публикации) {#d188-genre-vs-audience-diagnosis}
+
+**Источник:** WP-442 сессия 2026-07-09 (C-033: 51 просмотр, 0 лайков), MEMORY.md.
+
+Две независимые гипотезы объясняют низкую вовлечённость публикации. Аудиторная гипотеза ведёт к таргетинговым правкам (кто видит), жанровая — к редизайну структуры (как подана идея).
+
+| | Аудиторная гипотеза | Жанровая гипотеза |
+|---|---|---|
+| **Что объясняет** | «Не та аудитория видит» | «Правильная аудитория видит, но не реагирует» |
+| **Сигнал** | Низкие impressions | OK impressions, низкий engagement |
+| **Лечение** | Таргетинг, распространение | Редизайн формата поста |
+| **Тест** | «Другая аудитория отреагировала бы?» | «Другой формат той же идеи → реакция изменилась бы?» |
+
+**Диагностический алгоритм:**
+- impressions низкие → аудиторная проблема
+- impressions OK, engagement = 0 → жанровая проблема
+
+**Типичная ошибка:** при engagement = 0 сразу менять аудиторию, не проверив, совпадает ли жанр поста с ожиданиями читателей.
+
+**Связанные различения:**
+- [PD.METHOD.051] «Блюдо, не кухня» — смежный метод (формат как фактор восприятия)
+
+**SoTA**: `current`
+- Revision criterion: появление эмпирической модели с количественным весом жанровой и аудиторной компоненты в объяснении engagement.
+
+---
+
+## [D.189] Изменение стиля жизни — отдельный навык (≠ решимость / сила воли) {#d189-lifestyle-change-as-skill}
+
+**Источник:** WP-330 сессия 2026-07-10 (карта возражений участников марафона систематичности, волна-2).
+
+**Определение**: **Навык изменения стиля жизни** — мета-навык: способность замечать собственные автоматизмы, записывать пропуски/отговорки/применённые методы и по этим записям заменять один метод другим (см. D.180). **Решимость** — разовое волевое усилие («с понедельника всё поменяю»), расходуемый ресурс без накопления данных.
+
+**Тест на различение**:
+- Поведение меняется через наблюдение и записи? → навык. Через напряжение и обещания себе? → решимость.
+- После срыва остаются данные (что, когда, какая отговорка)? → навык. Остаётся только вина? → решимость.
+
+**Типичная путаница:** «мне не хватило силы воли» (срыв объясняется характером, а не отсутствием навыка); «нужно просто привыкнуть» (индикатор неверной модели — формируется не привычка силой повторения, а замена метода, см. D.180).
+
+**Почему это важно:** отсутствие этого навыка не осознаётся — слепое пятно: чтобы заметить, что навыка нет, нужен сам навык. Без него любая практика ставится «через силу» и умирает; с ним любой объект («стакан воды») становится тренажёром. Устная формулировка пилота: «идеальный результат марафона — чтобы у вас появился навык постановки любого навыка» (встреча 08.07.2026).
+
+**Связанные различения:**
+- [D.093] Стиль жизни как архитектура vs привычки — навык изменения работает поверх этого различения (см. секцию Dynamics в D.093)
+- [D.155] Диагностика предшествует действию — тот же принцип на уровне состояний
+- [D.180] Стиль = набор методов — навык изменения = способность менять состав методов
+- [PD.METHOD.042] Стоп-цикл — инструмент самонаблюдения, частный случай применения навыка
+
+**SoTA**: `current`
+- Revision criterion: изменится, если появятся данные, что перестройка стиля жизни надёжно достигается без самонаблюдения (чисто средовым дизайном).
+
+---
+
+## [D.190] Мышление железного человека ≠ Мышление автомобилиста {#d190-ironman-vs-driver-mindset}
+
+**Источник:** fleeting-notes.md, запись 6 июня 2026, 07:35; пояснение пилота 10.07.2026 (apply-captures, R15): отдельный когнитивный паттерн, не совпадает с ролевой парой HD #56.
+
+**Определение**: два способа отношения к инструменту (ИИ/экзокортексу), различающиеся не деятельностью (что делаешь — см. HD #56), а когнитивным паттерном (как воспринимаешь границы инструмента):
+- **Мышление железного человека** — инструмент воспринимается как продолжение собственного мышления: граница инструмента = материал для перепроектирования, не потолок возможностей.
+- **Мышление автомобилиста** — инструмент воспринимается как готовый продукт: едешь туда, куда ведёт дорога, а потолок инструмента незаметно принимается за собственный потолок.
+
+**Отличие от HD #56 (Пользователь ИИ ≠ Разработчик собственных агентов):** HD #56 описывает роль — что делает деятель (использует готовое / строит своё). D.190 описывает установку восприятия, которая может не совпадать с ролью: формальный «разработчик» может мыслить «автомобилистом» (следовать шаблону, не трогать границы), и наоборот.
+
+**Тест на различение**: «Столкнувшись с потолком инструмента, я ищу способ его раздвинуть, или принимаю его как данность маршрута?» Раздвигаю → мышление железного человека. Принимаю → мышление автомобилиста.
+
+**Связанные различения:**
+- HD #56 (`~/IWE/.claude/rules/distinctions.md`): Пользователь ИИ ≠ Разработчик собственных агентов — ролевая пара, к которой D.190 добавляет установочный (mindset) слой
+- PD.FORM.137 §2-3: «костюм железного человека» как метафора уровня 2 нарратива
+
+**Не путать:** «мышление автомобилиста» ≠ «плохое мышление» — нормальная и достаточная позиция для большинства применений инструмента; проблема возникает, только когда потолок инструмента ошибочно принимается за потолок задачи.
+
+---
+
+## [D.191] Тренажёр малого действия ≠ Датчик состояния {#d191-trainer-vs-sensor}
+
+**Источник:** WP-330 сессия 2026-07-10 (карта возражений, «Важная развилка внутри типа»).
+
+**Определение**: **Тренажёр** — интерпретация малого ежедневного действия как упражнения, которое постепенно укрепляет «мускул внимания» / мышление о системе: ценность действия в самом акте исполнения. **Датчик** — интерпретация того же действия как сигнала о текущем состоянии системы: действие настолько дёшево, что переживает и штиль, и гиперфокус; его отсутствие значит «что-то не так», а не «не хватило силы».
+
+**Тест на различение**:
+- Срыв действия объясняется «не натренировался» / «не хватило воли»? → тренажёр-интерпретация.
+- Срыв объясняется «датчик мигнул — где поломка?» / «что в системе изменилось»? → датчик-интерпретация.
+- Действие ценно само по себе или как факт? → тренажёр / датчик.
+
+**Типичная путаница:** назначать одно объяснение всем участникам. У Типа А (легко стартует, срывается в стабильном потоке) — объяснение «тренажёр» резонирует; у Типа Б (большое идёт в гиперфокусе, умирает именно мелкое ежедневное) — то же объяснение «отскакивает» (диагноз инвертирован). Диагностика: вопрос «у кого большое шло легко, а умирало мелкое?» публично разделяет типы и даёт каждому нужный фрейм.
+
+**Связанные различения:**
+- [D.189] Изменение стиля жизни ≠ решимость — стакан воды как тренажёр в контексте навыка постановки навыка
+- [D.180] Стиль = набор методов — контекст для «датчик = сигнал о методах»
+
+**SoTA**: `current`
+- Revision criterion: изменится, если появятся данные о третьем типе аудитории, для которого ни тренажёр, ни датчик-интерпретация не работают.
+
+---
+
+## [D.192] «Много думать» ≠ «Много готовиться» {#d192-mnogo-dumat-vs-mnogo-gotovitsya}
+
+**Источник:** резидентура 13.07.2026, §3, §13 (кейс донастройки инструмента вместо цикла гипотеза-тест; рефлексия про перебор моделей).
+
+**Определение**: **«Много думать»** — формулировка, которая маскирует происходящее: под видом мышления человек занят бесконечной подготовкой к действию (донастройка инструмента, перебор вариантов, улучшение системы), откладывающей выход во внешний мир. **«Много готовиться»** — честное название той же активности: растёт готовность, а проверка гипотезы реальностью — нет.
+
+**Антипаттерн «подготовка подготовки»**: донастройка инструмента/системы/связки агентов вместо выпуска рабочего продукта и получения обратной связи от мира. Признаки: донастройка вместо теста гипотезы; перебор моделей/инструментов «а вдруг лучше» при работающем текущем; итог периода — «работы много, но не в направлении цели».
+
+**Тест на различение**:
+- Донастройка/перебор вызваны реальным ограничением (не хватает токенов, блокировка, задача провалена текущим инструментом)? → законное улучшение.
+- Донастройка/перебор вызваны гипотетическим «а вдруг другой инструмент ближе к идеалу» при работающем текущем? → подготовка подготовки.
+
+**Связанное наблюдение**: качество информации важнее качества инструмента/модели — для большинства задач достаточно доступных средств, прорыв делается на стороне данных о конкретной ситуации, не на стороне выбора инструмента.
+
+**Связанные различения:**
+- [PD.FAIL.070](../05-failure-modes/PD.FAIL.070-conceptualization-without-grounding.md) Концептуализация без заземления — тот же класс отказа (правильные слова/настройка вместо действия и проверки), но на уровне освоения понятий, не на уровне рабочих циклов
+- [PD.FAIL.071](../05-failure-modes/PD.FAIL.071-method-collecting-without-culture.md) Коллекционирование методов без культуры — соседний режим избегания: копится инструментарий, стиль жизни не меняется
+
+**SoTA**: `current`
+- Revision criterion: изменится, если найдётся случай, где систематическая донастройка инструмента без внешней проверки гипотезы всё же давала лучший результат, чем цикл гипотеза → тест → обратная связь.
+
+---
+
+## [D.193] Развитие ресурса ≠ Умение применять ресурс {#d193-developing-resource-vs-applying-it}
+
+**Источник:** WP-167 (контент-сессия 2026-07-10); commit c757fe6 (DS-Tseren-Brand, C-038 «Медитация — это жим лёжа для внимания»); session-close 2026-07-10.
+
+Практика X развивает способность/ресурс Y. Но наличие развитого Y не означает автоматического умения применять Y к задачам — между ними промежуточный шаг Z (техника, метод, навык применения).
+
+**Примеры:**
+
+| Практика X | Развивает Y | Не гарантирует Z |
+|------------|-------------|-----------------|
+| Медитация | Устойчивость внимания | Умение направить внимание на нужное в нужный момент |
+| Жим лёжа | Силу грудных мышц | Умение применить силу в борьбе/подъёме |
+| Чтение книг | Запас понятий и моделей | Умение мыслить этими моделями в реальных ситуациях |
+| Бег | Аэробную выносливость | Умение распределить темп на марафоне |
+
+**Структура:** «X тренирует Y. Y используется в Z-задаче, но через промежуточный шаг: [техника применения].»
+
+**Второй порядок:** Вопрос не только «какой метод применяю?», но и «какова доля времени/ресурсов на развитие Y vs на применение Y?» Тренировка без применения = накопление потенциала без отдачи.
+
+**Применение:** при критике практики — различать «практика не развивает Y» (слабая практика) vs «практика развивает Y, но не учит применять Y» (пропущен Z-шаг). Это второй порядок критики: работающая тренировка при неверном применении.
+
+**Связанные различения:**
+- [D.007] Метод ≠ Навык — метод = способ действия; навык = развитая способность его исполнять (смежно: навык применения Y и есть Z-шаг)
+- [D.181] Опыт ≠ Владение методом + SOTA — смежно: «опыт» может включать практику без осознанного применения
+
+**SoTA**: `current`
+- Revision criterion: появление эмпирических данных о том, что развитие определённых ресурсов автоматически влечёт умение их применять (без промежуточного Z-шага).
+
+---
+
+## [D.194] Thinking Mastery vs. Applied Mastery — by Work-Product Kind {#d194-thinking-vs-applied-mastery-work-product}
+
+**Definition**: Both thinking mastery and applied mastery produce a work product, but of a different kind. **Thinking mastery** (мыслительное мастерство) resolves a Проблема (no known method) into a Задача or Формулировка работы (task or work formulation, DP.D.053) — its work product is a hypothesis, a task description, or a solution description, which may exist only in the author's head or as a light note, not yet realized in the world. **Applied mastery** (прикладное мастерство) executes an already-determined Задача/ФР through a specific applied method (front-crawl swimming technique, bookkeeping, DevOps) into the Работа itself (DP.D.053) — a document, a system, or a change in a system's state, realized in the physical or digital world. Applied mastery spans professional mastery (the task belongs to work), everyday/household mastery (e.g., cooking an omelet for oneself), and self-care mastery.
+
+**Distinction Test**:
+- Is the work product still a description of what to do (a task, a hypothesis, a spec) — possibly unexpressed outside the author's head? → thinking mastery.
+- Is the work product the thing itself, realized in the world (the finished document, the running system, the changed state)? → applied mastery.
+- Is the applied method used at work, at home, or on oneself? (Work → professional mastery; home/self-directed → everyday/self-care mastery — both remain applied mastery.)
+
+| Thinking mastery | vs. | Applied mastery |
+|---|---|---|
+| Resolves Проблема into Задача/ФР (DP.D.053) | | Executes Задача/ФР into Работа (DP.D.053) |
+| Work product: hypothesis, task description, solution description | | Work product: the realized document, system, or system state |
+| May stay entirely in the author's head | | Always realized outside the head, in the world |
+| Developed via intellect-stack transdisciplines | | Developed via a specific applied method (front crawl, bookkeeping, DevOps) |
+| Universally transferable | | Scoped to a domain: professional, household/everyday, or self-care |
+
+**Typical Confusion**: Treating "no visible output yet" as "no work product at all" — a hypothesis held in the head is still thinking mastery's work product, just not yet materialized. Treating applied-mastery domains as auto-derivable from behavioral data (sleep quality or focus persistence describe HOW an activity went, not WHICH applied-mastery domain the pilot is developing) — the pilot must name the applied-mastery domain explicitly (see PD.CAT.006).
+
+**Why It Matters**: Without this distinction, a personal-development guide cannot tell "produce a plan/hypothesis" (needs thinking mastery, intellect-stack) apart from "execute a known method to a finished result" (needs applied mastery, a specific discipline) — and risks coaching the wrong kind of mastery for the situation at hand.
+
+**Related Items**:
+- Formalization: PD.FORM.019 (Intelligence Stack) §5, §6
+- Distinction: D.046 (Transdiscipline vs. Discipline), D.047 (Education vs. Professionalism), D.195 (Проблема ≠ Задача ≠ ФР ≠ Работа)
+- Catalog: PD.CAT.006 (Осваиваемые прикладные мастерства)
+
+**SoTA**: `current`
+- Revision criterion: Would change if a work product realized in the world (a finished document/system) turns out producible by thinking mastery alone, without an applied method
+
+---
+
+## [D.195] Проблема ≠ Задача ≠ Формулировка работы ≠ Работа {#d195-problem-task-formulation-work}
+
+Паттерн: A (указатель — SoT во внешнем Pack, тело не дублируется).
+
+> Определение: `DP.D.053-problem-task-workflow.md` (SoT — PACK-digital-platform, `pack/digital-platform/01-domain-contract/DP.D.053-problem-task-workflow.md`)
+
+**Четыре уровня** (полностью — см. SoT): Проблема (ступор, метод неизвестен) → Задача (метод известен, результат — нет) → Формулировка работы (спецификация: исполнитель, метод, срок, рабочий продукт) → Работа (исполнение в физическом мире).
+
+**Применение в personal-development:** мыслительное мастерство (D.194) действует на переходе Проблема→Задача и частично Задача→ФР; прикладное мастерство (D.194) действует на переходе Задача/ФР→Работа. Уровень, на котором остановился рабочий продукт, и есть операционный тест D.194: продукт ещё описание/гипотеза (Задача или ФР) → мыслительное мастерство; продукт — реализация (Работа) → прикладное.
+
+**Related Items**:
+- Distinction: D.194 (Thinking Mastery vs. Applied Mastery)
+- Внешний SoT: DP.D.053 (PACK-digital-platform) — то же различение уже указано авторским каталогом PD.CAT.005 → PD.IC.001 (публичный/контентный контекст, не операционная формализация)
+
+**SoTA**: `current` (наследует ревизию внешнего SoT — DP.D.053)
+- Revision criterion: см. DP.D.053; локально — если уровни ФР и Работа перестанут различаться применительно к прикладному мастерству
+
+---
+
+## [D.196] SPF «Mentor» (R.003) ≠ MIM «Наставник» (MIM.R.001) {#d196-spf-mentor-vs-mim-nastavnik}
+
+**Definition**: Два разных понятия делят одно английское слово «Mentor» в двух разных Pack — это лексическая омонимия, не эквивалентность и не специализация одного в другом.
+
+| SPF `R.003 Mentor` ([02A-roles.md](../02-domain-entities/02A-roles.md#mentor)) | vs. | MIM `Наставник` (`MIM.R.001`, PACK-MIM) |
+|---|---|---|
+| Опытный практик, даёт обратную связь на основе собственного освоения метода | | Составная сервисная роль (Диагност⊗Навигатор⊗Преподаватель-лидер⊗Преподаватель-предметник) |
+| Реактивный, ad hoc, привязан к конкретному методу | | Always-on: диагноз состояния + рекомендация по запросу в любой момент, любой предметной области практикума |
+| Формализован как scaffold — методы помечены `(future)`, ни один не реализован | | Обработчик роли реализован и задеплоен на `pilot` (тесты 36/36); grounding-гейт по спецификации `DP.M.386` (сама спецификация — `status: draft`) |
+
+**Distinction Test**: Можно ли подставить одно определение вместо другого без потери смысла? Нет — SPF-Mentor не имеет composite-состава и always-on режима; MIM-Наставник не привязан к «собственному мастерству метода конкретного практика» как обязательному условию.
+
+**Typical Confusion**: Поиск/грep по слову «Mentor»/«Наставник» в PACK-personal и PACK-MIM возвращает оба понятия без явного различения между ними (найдено при аудите ролевого реестра платформы, WP-498, 2026-08-12 — пир-сессия Claude+Codex не поймала коллизию сразу, т.к. индексы PACK-personal и PACK-MIM грепались раздельно).
+
+**Why It Matters**: Без явного различения агент или человек, наткнувшись на «R.003 Mentor» в PACK-personal, может ошибочно решить, что это тот же (или частично тот же) функционал, что уже реализованный always-on Наставник — и либо задвоить работу, либо приписать SPF-роли возможности, которых у неё нет.
+
+**Related Items**:
+- Roles: [02A-roles.md#mentor](../02-domain-entities/02A-roles.md#mentor)
+- Внешний: `PACK-MIM/pack/mim/02-domain-entities/MIM.R.001-mentor.md` (§Режим 2)
+- WP-498 (Наставник ИИ: диагноз и рекомендация) — контекст находки
+
+**SoTA**: `current`
+- Revision criterion: если SPF `R.003` когда-либо будет формализован реальными методами/WP — пересмотреть, не стала ли омонимия частичным пересечением
+
+---
+
+## [D.197] Производный сигнал, выданный за характеристику ≠ независимая характеристика {#d197-derived-signal-vs-independent-characteristic}
+
+**Definition**: Если формула кандидатской характеристики/счётчика целиком выводится из тех же сигналов, что уже питают другую метрику — не пересекается частично, а совпадает по источнику, без дополнительного независимого свидетельства, — у кандидата нет собственных данных. Он переупаковывает уже существующую метрику под новым именем (и, возможно, гейтит отдельную лестницу решений), а не измеряет отдельное свойство.
+
+**Distinction Test**: «У этой характеристики есть хотя бы один источник данных, которого нет у метрики, на которую она похожа? Или её значение полностью реконструируется из уже собираемых сигналов другой метрики?» Независимый источник есть → отдельная характеристика, даже при высокой корреляции с соседней метрикой. Источника нет, значение полностью выводимо из чужих сигналов → аспект/переупаковка существующей метрики, не отдельный счётчик.
+
+**Typical Confusion**: Тематическая непохожесть или высокая корреляция принимаются за самостоятельность новой метрики («выглядит как отдельная способность — заслуживает отдельного счётчика»), хотя при проверке формулы обе метрики читают ровно те же исходные сигналы событий.
+
+**Living case (WP-576, ревизия модели характеристик создателя v6)**: кандидатская характеристика «способность производить» опиралась на те же сигналы, что уже собранность (`bh.inv`+`bh.met`, PD.FORM.089 §12) — без собственного независимого источника, лишь гейтя отдельную лестницу (степень квалификации). Решение: не вводить десятой отдельной характеристикой, а зачесть как ещё один аспект собранности «в результате» — тем же приёмом, каким ранее «регулярность» стала аспектом собранности, а не отдельной характеристикой.
+
+**Why It Matters**: Без этого теста система метрик/характеристик разрастается счётчиками, которые не добавляют информации — только переименовывают уже наблюдаемый сигнал под новым ярлыком. Каждый лишний счётчик — лишняя строка отчётности, лишний параметр калибровки порогов и ложное ощущение, что измерено больше, чем на самом деле.
+
+**Открытый нюанс** (не решается этим различением, честно оставлен как есть): разный ГОРИЗОНТ АГРЕГАЦИИ одних и тех же сигналов не обязательно подпадает под этот тест «нет своего источника → не отдельная характеристика». Пример: PD.FORM.093 §3.2 держит «Собранность» (сигналы `bh.sys`+`bh.stb`, окно — текущая неделя) и «Регулярность» (те же `bh.sys`+`bh.stb`, окно — 12 недель) как ДВЕ разные gate-характеристики, а не как одну с аспектом — разграничение там идёт через окно агрегации, а не через это правило. Это не противоречие (другой механизм разграничения, не «читает тот же сигнал без трансформации»), но граница между «другое агрегирующее окно = самостоятельная метрика» и «то же окно и тот же сигнал = не самостоятельна» этим различением не формализована.
+
+**Related Items**:
+- Живой случай: WP-576, `CONCEPT-creator-characteristics-v6.md` §8-9 (MC-sessions, commit `86c5d3d7`)
+- Прецедент того же приёма: «регулярность → аспект собранности» (более ранняя ревизия модели, до v6)
+- Смежная, не дублирующая карточка: PD.FORM.093 §3.1/§4.1 (каталог 8 характеристик Проактивного) — там же пограничный случай «Регулярность vs Собранность», см. «Открытый нюанс» выше
+- Сигналы: PD.FORM.089 §12 (`bh.inv` инвестиционность времени, `bh.met` методичность — базовые RCS-сигналы Аттестатора)
+
+---
+
+## [D.198] Смена формулы оценки ≠ Развитие человека {#d198-formula-change-vs-development}
+
+**Definition**: Изменение ступени/оценки при переходе на новую модель/формулу измерения характеристик не засчитывается как развитие человека — это артефакт смены инструмента измерения, а не факт, установленный об измеряемом.
+
+**Источник:** session-transcript 2026-09-12 (peer-сессия РП-250, Codex+Kimi, ходы 07–08) + git diff (MC-sessions report.md), при добавлении РП-576 (модель характеристик v6) в годовой план.
+
+**Правило:** Оценка версионируется — версия, происхождение, дата, уверенность. Старая оценка и её исходные свидетельства сохраняются при смене формулы, не перезаписываются. «Развитием» считается только изменение, подтверждённое НОВЫМИ свидетельствами по действующей версии формулы. При нехватке сигнала новая ступень не присваивается — остаётся явно обозначенная действующая версия (пример: v5).
+
+**Distinction Test**: Изменилась ступень человека потому, что появились новые наблюдения о нём (прогресс в практике, новые свидетельства) — или потому, что поменялась сама формула/модель, по которой ступень вычисляется? Второе → не развитие, а версионный артефакт измерения.
+
+**Typical Confusion**: Пересчёт профилей по новой формуле статистически сдвигает ступени у части людей без единого изменения в их практике — если не различать источник изменения, это читается как «резкое развитие/деградация» когорты, хотя изменился только измерительный инструмент.
+
+**Why It Matters**: Без этого различения система оценки не может отделить наблюдаемое развитие человека от эффекта смены модели оценки — риск ложных выводов о прогрессе/регрессе целой когорты при каждом пересмотре формулы.
+
+**Related Items**:
+- Formalization: PD.FORM.089 (диагностика ступени, Learner RCS) — смежно: D.198 защищает сопоставимость оценок PD.FORM.089 при смене версии формулы
+- PACK-MIM — измерение как таковое (смежный Pack; конкретная сущность не проверена, ссылка намеренно не детализирована)
+
+**SoTA**: `current`
+- Revision criterion: появление контрпримера, где смена формулы оценки без новых свидетельств о человеке всё же корректно засчитывалась как развитие.
+
+---
+
+## [D.199] Имя работы «⟨Метод⟩ ⟨Результат⟩» ≠ «⟨Метод⟩ ⟨Процесс⟩» {#d199-work-name-method-result-vs-method-process}
+
+**Definition**: Имя работы или проекта строится по формуле «⟨метод⟩ ⟨результат⟩»: метод отвечает на вопрос «как делаем» (отглагольное существительное со своим объектом), результат — на вопрос «что получаем» (существительное, называющее готовый артефакт — систему, документ, построенный механизм). Формула держит ровно одну пару метод-результат. Если в слот результата попадает ещё один процесс без объекта (голое «импорт», «учёт», «разбор») или через «для»/«чтобы» пристёгнута вторая пара метод-результат, имя перестаёт называть одну работу и превращается в описание цепочки из двух работ.
+
+**Пример (эволюция одного имени, чат с пилотом 2026-09-16)**:
+
+| Имя | Разбор | Годится |
+|---|---|---|
+| «Проект автоматизации учёта доходов и расходов» | Результат «учёт» — процесс без объекта, артефакта не видно | Нет |
+| «Проект автоматизации разбора банковских выписок для дашборда личного бюджета» | Метод продублирован («автоматизация» + «разбора»), результат вынесен во вторую пару через «для» | Нет |
+| «Проект импорта банковских выписок в дашборд личного бюджета» | Один метод («импорт банковских выписок»), один результат-артефакт («дашборд личного бюджета») | Да |
+| «Проект автоматизации конвейера импорта банковских выписок» | Метод «автоматизация», результат — «конвейер» (построенный механизм, не сам идущий процесс импорта); аналог — «Проект создания конвейера сборки автомобиля» | Да |
+
+**Distinction Test**: «У результата есть проверяемый выход, или это ещё один процесс без объекта?» Процесс без объекта (голое отглагольное существительное) → неполное имя. Готовый артефакт, включая построенный механизм вроде конвейера, → полное имя. Второй тест: «в имени ровно одна пара метод-результат, или пристёгнута вторая через "для"/"чтобы"?» Вторая пара → вынести в описание работы, не держать в имени.
+
+**Typical Confusion**: Путают «построенный механизм» (конвейер, дашборд, система — его строят один раз, дальше он работает) с «идущим процессом» (импорт, учёт, разбор — деятельность без выхода). Оба звучат как отглагольные существительные, но только первое годится в слот результата.
+
+**Why It Matters**: Без формулы имя либо теряет результат (называет только деятельность — непонятно, что построено), либо прячет результат в хвосте после «для» (первым читается не то, что реально строится). Оба искажения встретились на одном живом примере подряд.
+
+**Related Items**:
+- Distinction: D.195 (Проблема ≠ Задача ≠ Формулировка работы ≠ Работа) — спецификация ФР уже включает «метод» и «рабочий продукт» как два из четырёх полей; D.199 — их корректная запись в одну строку имени.
+
+**SoTA**: `current`
+- Revision criterion: пересмотреть, если найдётся легитимный случай работы с двумя равноправными результатами, которые формула «один метод — один результат» не может выразить без потери смысла.
 
 ---

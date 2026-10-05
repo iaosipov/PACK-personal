@@ -1,0 +1,36 @@
+#!/usr/bin/env bash
+# commit-msg hook — requires [routing-bypass] tag when pre-commit's [R0] was bypassed
+# via ALLOW_ROUTING_BYPASS=1 (WP-429 Ф6.2). Marker is unconditionally cleared at the
+# top of every run so an aborted commit attempt never leaks its bypass requirement
+# onto the next, unrelated commit (HIGH-2 finding, 2026-07-27 independent review).
+GIT_DIR="$(git rev-parse --git-dir)"
+MARKER="$GIT_DIR/ROUTING_BYPASS_USED"
+MSG_FILE="$1"
+
+if [ -f "$MARKER" ]; then
+  rm -f "$MARKER"
+  if ! grep -qF '[routing-bypass]' "$MSG_FILE" 2>/dev/null; then
+    echo ""
+    echo "❌ Commit blocked: ALLOW_ROUTING_BYPASS=1 использован, но тег [routing-bypass] отсутствует в сообщении коммита."
+    echo "   Добавь тег [routing-bypass] в сообщение коммита, чтобы обход оставлял след."
+    exit 1
+  fi
+fi
+
+# pack-lint's [R7] requires [pack-gate-bypass: <причина>] whenever staged diff
+# touches a critical Pack path (manifest / name-cards / SPF structure) — see
+# WP-474 Ф11. Same marker-lifecycle pattern as ROUTING_BYPASS_USED above, own
+# marker/tag: R7 sets it unconditionally on every critical touch, not behind
+# an opt-in env var, so this check is unconditional too (no ALLOW_* gate).
+PACK_GATE_MARKER="$GIT_DIR/PACK_GATE_BYPASS_USED"
+if [ -f "$PACK_GATE_MARKER" ]; then
+  rm -f "$PACK_GATE_MARKER"
+  if ! grep -qE '\[pack-gate-bypass:[[:space:]]*[^][:space:]][^][]*\]' "$MSG_FILE" 2>/dev/null; then
+    echo ""
+    echo "❌ Commit blocked: изменение затрагивает критичный путь Pack (манифест / name-cards / структура SPF)."
+    echo "   Добавь тег [pack-gate-bypass: <причина>] в сообщение коммита (причина обязательна, не пустая)."
+    exit 1
+  fi
+fi
+
+exit 0

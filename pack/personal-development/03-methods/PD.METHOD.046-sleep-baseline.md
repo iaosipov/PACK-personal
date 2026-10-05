@@ -3,6 +3,7 @@ id: PD.METHOD.046
 type: method
 domain: personal-development
 status: draft
+last_updated: 2026-07-23
 valid_from: 2026-05-31
 wp: WP-377
 name_ru: "Установка baseline сна (физический слой ст. 0)"
@@ -24,11 +25,23 @@ source: "WP-377 Ф1.5 (2026-05-31): метод measurement для субслоя
 
 ## Описание
 
-**Метод установки baseline сна** — процедура определения индивидуального порога saneness по субслою «сон» физического слоя ст. 0 ([PD.FORM.138 §2 №1](../02-domain-entities/phys-program/PD.FORM.138-physical-layer-stage-zero.md)).
+**Метод установки baseline сна** — процедура определения индивидуального порога saneness по субслою «сон» физического слоя ст. 0 ([PD.FORM.138 §2 №1](../02-domain-entities/formalizations/PD.FORM.138-physical-layer-stage-zero.md)).
 
-Метод производит baseline-значение, относительно которого детектируется просадка субслоя (триггер пауза слотов саморазвития, [PD.FORM.138 §4](../02-domain-entities/phys-program/PD.FORM.138-physical-layer-stage-zero.md)).
+Метод производит baseline-значение, относительно которого детектируется просадка субслоя (триггер пауза слотов саморазвития, [PD.FORM.138 §4](../02-domain-entities/formalizations/PD.FORM.138-physical-layer-stage-zero.md)).
 
 Метод — специализация [PD.METHOD.001 Time Accounting](PD.METHOD.001-time-accounting.md) для регистрации факта сна.
+
+---
+
+## Forces
+
+_(Optional, WP-448 Ф12) Какие конкурирующие давления удерживает метод._
+
+| Force | Tension |
+|-------|---------|
+| Точность биометрии ↔ доступность без wearable | Метод предполагает данные Pillow за 14 дней (§«Вход»), но при отсутствии устройства допускается менее точная ручная оценка «во сколько лёг/встал» (§«Wearable dependency») — порог входа конкурирует с точностью сигнала |
+| Стабильность baseline ↔ чувствительность к смене ритма | Baseline пересчитывается раз в месяц (§«Calibration period»), что даёт устойчивый порог, но смена ритма жизни (переезд, новая работа) требует внепланового пересчёта — иначе устойчивый порог перестаёт отражать реальность |
+| Порог saneness ↔ соблазн оптимума | Метод явно фиксирует «baseline, не оптимум» (§«Метрика baseline»), но восьмичасовой сон с REM-фазами как ориентир конкурирует со скромным порогом «носитель работает достаточно», который метод удерживает |
 
 ---
 
@@ -66,7 +79,7 @@ source: "WP-377 Ф1.5 (2026-05-31): метод measurement для субслоя
 
 | Условие | Действие |
 |---------|----------|
-| Длительность < baseline 2 ночи подряд | Сигнал просадки субслоя «сон» от [PD.ROLE.006](../02-domain-entities/phys-program/PD.ROLE.006-body-as-first-system.md) |
+| Длительность < baseline 2 ночи подряд | Сигнал просадки субслоя «сон» от [PD.ROLE.006](../02-domain-entities/roles/PD.ROLE.006-body-as-first-system.md) |
 | Качество < baseline 2 ночи подряд | Сигнал просадки субслоя «сон» |
 | Длительность < baseline >7 дней | Сигнал «вне scope» — рекомендация консультации специалиста |
 
@@ -102,10 +115,27 @@ source: "WP-377 Ф1.5 (2026-05-31): метод measurement для субслоя
 
 ---
 
+## Bias-Annotation (tentative)
+
+Tentative — карточка в статусе draft, ещё не откалибрована практикой.
+
+_(Optional, WP-448 Ф12) Куда систематически съезжает внимание практикующего. Не дублирует «Failure Modes» — там «что пойдёт не так», здесь «куда дрейфует внимание»._
+
+| Bias | Direction of distortion |
+|------|--------------------------|
+| Удобство ручного ввода перевешивает точность | При отсутствии Pillow оценку «во сколько лёг/встал» проще вносить вечером, хотя метод требует утреннюю оценку в течение 2ч после пробуждения (§«Latency sensitivity») — внимание смещается от точной привязки ко времени к простоте записи |
+| Просадка читается как повод для интервенции | Метод (специализация Time Accounting) регистрирует факт, но при 2 ночах подряд ниже baseline внимание практика съезжает к попытке немедленно «исправить» сон, минуя различение measurement/intervention |
+
+---
+
 ## Связи
 
 - **produces:** baseline-значение для субслоя «сон» PD.FORM.138 §2
-- **requires_role:** [PD.ROLE.006 Тело как первая система](../02-domain-entities/phys-program/PD.ROLE.006-body-as-first-system.md)
+- **requires_role:** [PD.ROLE.006 Тело как первая система](../02-domain-entities/roles/PD.ROLE.006-body-as-first-system.md)
 - **see_also:** [PD.PRINC.034 Evening Alarm](../01-domain-contract/01C-principles/PD.PRINC.034.md) (если файл существует) — принцип «режим дня начинается с засыпания»
 - **see_also:** [PD.FORM.073 Chronotype Synchrony Effect](../02-domain-entities/formalizations/PD.FORM.073-chronotype-synchrony.md) (если файл существует) — индивидуальные различия хронотипа влияют на baseline
 - **implementation_guide:** [systems-based-fitness](https://github.com/aisystant/docs/tree/main/docs/ru/personal/systems-based-fitness) — operational руководство по физическому слою
+
+---
+
+> 2026-07-23 — миграция на обогащённый формат карточки (Forces + Bias-Annotation), WP-448 Ф12. Эталон формата: `pack/_template/03-methods/_method-card-template.md`.

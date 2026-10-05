@@ -5,7 +5,7 @@ status: active
 summary: "Метод отбора рабочих продуктов в план недели: из приоритетов месяца и carry-over — в упорядоченный список с бюджетами"
 sota: current
 created: 2026-04-20
-last_updated: 2026-04-20
+last_updated: 2026-07-23
 related:
   produces: [PD.WP.007]
   uses: [PD.D.042, PD.D.043, PD.D.044]
@@ -41,6 +41,18 @@ Selection is NOT:
 
 ---
 
+## Forces
+
+_(Optional, WP-448 Ф12) Competing pressures the method holds in balance._
+
+| Force | Tension |
+|-------|---------|
+| Budget realism ↔ priority visibility | Fitting selected WPs to available hours (Purpose: Budget realism) competes with keeping every trade-off explicit (Priority visibility) — trimming to fit budget can silently demote a WP whose priority was never surfaced |
+| Carry-over triage ↔ new WP admission | Every pending WP from the previous week must be re-validated (Constraints: "Carry-over triage"), competing with new WPs entering the same pool via WP Gate during the week |
+| Named ТОС (Action step 4) ↔ multi-WP breadth | Naming one bottleneck concentrates attention on a single constraint, while the candidate pool (Action step 1) pulls toward representing every active R1-RN priority |
+
+---
+
 ## Inputs
 
 | Input | Source | Required? |
@@ -70,6 +82,20 @@ Four steps, executed in order inside Strategy Session (Monday):
 |--------|------|-------------|
 | Priority projects list | [PD.WP.007](../04-work-products/PD.WP.007-priority-projects-list.md) | Ordered WPs for the week with budgets — downstream into WeekPlan document (IWE implementation) |
 
+## Связь РП со ставками
+
+РП не обязана быть экспериментом, но до начала работы имеет явное основание:
+`tests H-NNN`, `enables H-NNN`, `responds H-NNN`, `researches` или
+`operational`. Для первых трёх допустима ровно одна основная гипотеза: иначе
+невозможно понять, какой результат относится к какой ставке. `researches`
+создаёт черновик гипотезы, а `operational` поддерживает норму, устраняет
+инцидент либо исполняет обязательство и не притворяется проверкой гипотезы.
+
+На отборе недели Стратег сверяет: РП, проверяющие главные гипотезы месяца,
+связаны с результатом месяца и ТОС; поддерживающие РП занимают только
+минимально необходимую ёмкость. Эта связь показывается в WeekPlan вместе с
+источником РП и возвращается в Week Close как факт для следующей сверки.
+
 ---
 
 ## Roles Involved
@@ -97,6 +123,17 @@ Four steps, executed in order inside Strategy Session (Monday):
 | PD.D.042 Important / Current | Selection protects important WPs from displacement by current noise |
 | PD.D.043 Planned / Urgent | Urgent WPs injected mid-week must be re-selected against existing budget, not simply added |
 | PD.D.044 Permanent / Temporary | Permanent (ongoing) WPs get minimal budget; episodic WPs get full estimate |
+
+---
+
+## Bias-Annotation
+
+_(Optional, WP-448 Ф12) Where a practitioner's attention systematically drifts._
+
+| Bias | Direction of distortion |
+|------|--------------------------|
+| Priority marks (Action step 2) read as fixed facts | Once a WP is marked 🔴/🟡/🟢/⚪, attention drifts from re-checking whether the mark still holds toward treating the label itself as settled |
+| Carry-over triage overweights "keep" | Attention drifts toward re-adding pending WPs by default (Constraints: "Carry-over triage"), because closing or demoting requires explicit justification that keeping does not — the four-way decision degrades into a two-way one |
 
 ---
 
@@ -147,3 +184,7 @@ Four steps, executed in order inside Strategy Session (Monday):
 - Method: [PD.METHOD.008 Strategizing](./PD.METHOD.008-strategizing.md)
 - Method: [PD.METHOD.009 Planning](./PD.METHOD.009-planning.md)
 - Map: [PD.MAP.001](../07-map/PD.MAP.001.md)
+
+---
+
+> 2026-07-23 — миграция на обогащённый формат карточки (Forces + Bias-Annotation), WP-448 Ф12. Эталон формата: `pack/_template/03-methods/_method-card-template.md`.
