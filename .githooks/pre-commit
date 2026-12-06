@@ -1,24 +1,21 @@
 #!/usr/bin/env bash
 # pre-commit hook — pack-lint (WP-242 Ф5) + [R0] placement-линтер (WP-429 Ф6.2)
 # tracked hook (.githooks/, паттерн WP-436) — вызывается через core.hooksPath.
-# auto-installed by install-pack-hooks.sh — не редактировать вручную, править SoT-скрипты.
+#
+# 2026-12-06: SoT-скрипты ($IWE/DS-MCP/knowledge-mcp/scripts/f6_placement_linter.py
+# и pack-lint.sh) удалены вместе с репозиторием knowledge-mcp — локально и на GitHub
+# их нет. Хук падал на каждом коммите, не выполняя ни одной проверки. Теперь — честный
+# пропуск с предупреждением. При возврате инструментария восстановить вызовы из
+# git-истории этого файла (версия до 955c2a9).
 set -uo pipefail
-IWE="${IWE_ROOT:-$HOME/IWE}"
-EXIT_CODE=0
 
-# Маркер стирается безусловно в начале КАЖДОГО прогона — переживает только от
+# Маркеры обхода стираются безусловно в начале КАЖДОГО прогона — переживают только от
 # "своего" pre-commit до "своего" commit-msg в рамках ОДНОЙ попытки коммита.
-# Без этого унаследованный маркер от прерванной попытки (editor abort до
-# commit-msg) блокирует следующий, никак не связанный коммит требованием тега.
+# Без этого унаследованный маркер от прерванной попытки блокирует следующий,
+# никак не связанный коммит требованием тега.
 rm -f "$(git rev-parse --git-dir)/ROUTING_BYPASS_USED"
+rm -f "$(git rev-parse --git-dir)/PACK_GATE_BYPASS_USED"
 
-if [ -z "${ALLOW_ROUTING_BYPASS:-}" ]; then
-  python3 "$IWE/DS-MCP/knowledge-mcp/scripts/f6_placement_linter.py" || EXIT_CODE=1
-else
-  touch "$(git rev-parse --git-dir)/ROUTING_BYPASS_USED"
-  echo "⚠️  [R0] placement-линтер пропущен: ALLOW_ROUTING_BYPASS=1 (требует тега [routing-bypass] в commit-msg)"
-fi
+echo "⚠️  pack pre-commit: линтеры недоступны (репозиторий DS-MCP/knowledge-mcp удалён) — проверки [R0]/pack-lint пропущены"
 
-bash "$IWE/DS-MCP/knowledge-mcp/scripts/pack-lint.sh" || EXIT_CODE=1
-
-exit $EXIT_CODE
+exit 0
