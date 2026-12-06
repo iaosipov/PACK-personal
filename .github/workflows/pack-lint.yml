@@ -8,6 +8,33 @@ on:
   workflow_dispatch:
 
 jobs:
+  check-card-frontmatter:
+    name: R1 — frontmatter обязательные поля
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check required frontmatter fields
+        run: bash .github/scripts/check-pack-cards.sh --rule R1
+
+  check-card-id-format:
+    name: R2 — формат идентификаторов
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check ID format
+        run: bash .github/scripts/check-pack-cards.sh --rule R2
+
+  check-card-placement:
+    name: R3 — раскладка по папкам
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check folder placement
+        run: bash .github/scripts/check-pack-cards.sh --rule R3
+
   check-id-collisions:
     name: R4 — ID collision detector
     runs-on: ubuntu-latest
